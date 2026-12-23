@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Firenze 3D — centro storico</title>
+<link rel="stylesheet" href="src/style.css">
+<script type="importmap">
+{ "imports": {
+    "three": "./vendor/three/three.module.js",
+    "three/addons/": "./vendor/three/addons/"
+} }
+</script>
+</head>
+<body class="loading">
+<canvas id="scene" tabindex="0" aria-label="Vista 3D di Firenze"></canvas>
+
+<div id="labels" aria-hidden="true"></div>
+<div id="marker" hidden></div>
+<div id="crosshair" hidden></div>
+
+<header id="brand">
+  <div class="wordmark">Firenze</div>
+  <div class="sub">centro storico · dai dati pubblici</div>
+</header>
+
+<nav id="modes" role="tablist" aria-label="Modalità di navigazione">
+  <button role="tab" data-mode="mappa" aria-selected="true"><span class="k">1</span>Mappa</button>
+  <button role="tab" data-mode="piedi" aria-selected="false"><span class="k">2</span>A piedi</button>
+  <button role="tab" data-mode="drone" aria-selected="false"><span class="k">3</span>Drone</button>
+</nav>
+
+<div id="tools">
+  <button data-panel="places" title="Luoghi (L)"><svg viewBox="0 0 20 20"><path d="M10 2.5c-3 0-5.3 2.3-5.3 5.2 0 3.9 5.3 9.8 5.3 9.8s5.3-5.9 5.3-9.8c0-2.9-2.3-5.2-5.3-5.2Z"/><circle cx="10" cy="7.8" r="1.9"/></svg><span>Luoghi</span></button>
+  <button data-panel="time" title="Ora del giorno (T)"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.8v2.4M10 15.8v2.4M1.8 10h2.4M15.8 10h2.4M4.2 4.2l1.7 1.7M14.1 14.1l1.7 1.7M4.2 15.8l1.7-1.7M14.1 5.9l1.7-1.7"/></svg><span id="timeLabel">10:30</span></button>
+  <button data-panel="quality" title="Qualità"><svg viewBox="0 0 20 20"><path d="M3 15h14M3 10h14M3 5h14"/><circle cx="7" cy="15" r="1.6"/><circle cx="13" cy="10" r="1.6"/><circle cx="9" cy="5" r="1.6"/></svg><span id="qualityLabel">Media</span></button>
+  <button data-panel="help" title="Comandi (H)"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.6"/><path d="M7.7 7.6a2.4 2.4 0 1 1 3.4 2.2c-.8.4-1.1.9-1.1 1.7v.4"/><circle cx="10" cy="14.4" r=".4"/></svg><span>Comandi</span></button>
+  <button data-panel="credits" title="Fonti e crediti"><svg viewBox="0 0 20 20"><path d="M4 3.5h9l3 3v10H4z"/><path d="M7 9h6M7 12h6M7 6h3"/></svg><span>Fonti</span></button>
+</div>
+
+<button id="compass" title="Nord in alto" aria-label="Bussola: clic per orientare a nord">
+  <svg viewBox="0 0 64 64"><g id="rose">
+    <circle cx="32" cy="32" r="29" class="ring"/>
+    <path d="M32 7 L37 32 L32 29 L27 32 Z" class="north"/>
+    <path d="M32 57 L27 32 L32 35 L37 32 Z" class="south"/>
+    <text x="32" y="20.5" text-anchor="middle">N</text>
+  </g></svg>
+</button>
+
+<section id="panel-places" class="panel" hidden>
+  <header><h2>Luoghi</h2><button class="close" aria-label="Chiudi">×</button></header>
+  <input id="placeSearch" type="search" placeholder="Cerca un luogo…" autocomplete="off" spellcheck="false">
+  <ol id="placeList"></ol>
+  <label class="toggle"><input id="labelsToggle" type="checkbox" checked> Mostra i nomi sulla scena</label>
+</section>
+
+<section id="panel-time" class="panel small" hidden>
+  <header><h2>Ora del giorno</h2><button class="close" aria-label="Chiudi">×</button></header>
+  <input id="timeRange" type="range" min="5.5" max="20.5" step="0.05" value="10.5" aria-label="Ora">
+  <div class="scale"><span>alba</span><span>mezzogiorno</span><span>tramonto</span></div>
+  <p class="note">Giornata di metà luglio, come il volo dell'ortofoto. Le ombre già presenti nella foto vengono schiarite quando il sole si abbassa.</p>
+</section>
+
+<section id="panel-quality" class="panel small" hidden>
+  <header><h2>Qualità</h2><button class="close" aria-label="Chiudi">×</button></header>
+  <div id="qualityChoices" class="choices">
+    <button data-q="bassa">Bassa</button><button data-q="media">Media</button><button data-q="alta">Alta</button>
+  </div>
+  <p class="note" id="qualityNote"></p>
+</section>
+
+<section id="panel-help" class="panel sheet" hidden>
+  <header><h2 id="helpTitle">Comandi</h2><button class="close" aria-label="Chiudi">×</button></header>
+  <dl id="helpList"></dl>
+  <p class="note">Tasti generali: <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> modalità · <kbd>L</kbd> luoghi · <kbd>T</kbd> ora · <kbd>N</kbd> nord · <kbd>H</kbd> questa scheda</p>
+</section>
+
+<section id="panel-credits" class="panel sheet" hidden>
+  <header><h2>Fonti e crediti</h2><button class="close" aria-label="Chiudi">×</button></header>
+  <ul id="creditList"></ul>
+  <p class="note">Tetti dal modello digitale delle superfici LiDAR, muri estrusi dalle impronte OpenStreetMap, colori dall'ortofoto. Le facciate sono disegnate da uno shader: finestre, porte e colori sono plausibili, non rilevati. Visualizzazione realizzata con three.js (licenza MIT).</p>
+</section>
+
+<div id="minimap" title="Clic per spostarti">
+  <canvas width="232" height="203"></canvas>
+  <button id="minimapToggle" aria-label="Riduci la minimappa">–</button>
+</div>
+
+<div id="hint" role="status"></div>
+<div id="progress" hidden><div class="bar"><i></i></div><span></span></div>
+<div id="stats" hidden></div>
+
+<div id="loading">
+  <div class="card">
+    <div class="wordmark">Firenze</div>
+    <div class="sub">il centro storico ricostruito dai dati pubblici</div>
+    <div class="bar"><i id="loadBar"></i></div>
+    <div id="loadText">Preparazione…</div>
+    <button id="enterBtn" disabled>Entra</button>
+    <p class="fine">Trascina per spostarti, rotella per avvicinarti. Comandi completi con <kbd>H</kbd>.</p>
+  </div>
+</div>
+
+<noscript><p class="noscript">Serve JavaScript e un browser con WebGL 2.</p></noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

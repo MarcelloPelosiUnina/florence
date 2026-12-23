@@ -1,0 +1,630 @@
+{
+ "version": 1,
+ "name": "Firenze — centro storico",
+ "crs": "EPSG:25832",
+ "origin": {
+  "e": 681500.0,
+  "n": 4848875.0,
+  "h": 45.0,
+  "lon": 11.2551294,
+  "lat": 43.7706812
+ },
+ "bounds": {
+  "minX": -1000,
+  "maxX": 1000,
+  "minZ": -875,
+  "maxZ": 875,
+  "minY": -13.02,
+  "maxY": 110.25
+ },
+ "chunkSize": 250,
+ "chunks": [
+  {
+   "id": "c_0_0",
+   "ix": 0,
+   "iz": 0,
+   "minY": -4.68,
+   "maxY": 29.51,
+   "mesh": "chunks/c_0_0.bin",
+   "ortho": "ortho/c_0_0.jpg",
+   "triangles": 18870
+  },
+  {
+   "id": "c_1_0",
+   "ix": 1,
+   "iz": 0,
+   "minY": -0.23,
+   "maxY": 22.05,
+   "mesh": "chunks/c_1_0.bin",
+   "ortho": "ortho/c_1_0.jpg",
+   "triangles": 9667
+  },
+  {
+   "id": "c_2_0",
+   "ix": 2,
+   "iz": 0,
+   "minY": -4.44,
+   "maxY": 29.58,
+   "mesh": "chunks/c_2_0.bin",
+   "ortho": "ortho/c_2_0.jpg",
+   "triangles": 29075
+  },
+  {
+   "id": "c_3_0",
+   "ix": 3,
+   "iz": 0,
+   "minY": -6.43,
+   "maxY": 34.06,
+   "mesh": "chunks/c_3_0.bin",
+   "ortho": "ortho/c_3_0.jpg",
+   "triangles": 26513
+  },
+  {
+   "id": "c_4_0",
+   "ix": 4,
+   "iz": 0,
+   "minY": 0.89,
+   "maxY": 32.88,
+   "mesh": "chunks/c_4_0.bin",
+   "ortho": "ortho/c_4_0.jpg",
+   "triangles": 31579
+  },
+  {
+   "id": "c_5_0",
+   "ix": 5,
+   "iz": 0,
+   "minY": 1.06,
+   "maxY": 42.2,
+   "mesh": "chunks/c_5_0.bin",
+   "ortho": "ortho/c_5_0.jpg",
+   "triangles": 17890
+  },
+  {
+   "id": "c_6_0",
+   "ix": 6,
+   "iz": 0,
+   "minY": 0.37,
+   "maxY": 38.78,
+   "mesh": "chunks/c_6_0.bin",
+   "ortho": "ortho/c_6_0.jpg",
+   "triangles": 19458
+  },
+  {
+   "id": "c_7_0",
+   "ix": 7,
+   "iz": 0,
+   "minY": -0.14,
+   "maxY": 30.12,
+   "mesh": "chunks/c_7_0.bin",
+   "ortho": "ortho/c_7_0.jpg",
+   "triangles": 15252
+  },
+  {
+   "id": "c_0_1",
+   "ix": 0,
+   "iz": 1,
+   "minY": -5.71,
+   "maxY": 26.78,
+   "mesh": "chunks/c_0_1.bin",
+   "ortho": "ortho/c_0_1.jpg",
+   "triangles": 24466
+  },
+  {
+   "id": "c_1_1",
+   "ix": 1,
+   "iz": 1,
+   "minY": -13.02,
+   "maxY": 66.12,
+   "mesh": "chunks/c_1_1.bin",
+   "ortho": "ortho/c_1_1.jpg",
+   "triangles": 22696
+  },
+  {
+   "id": "c_2_1",
+   "ix": 2,
+   "iz": 1,
+   "minY": -5.3,
+   "maxY": 66.12,
+   "mesh": "chunks/c_2_1.bin",
+   "ortho": "ortho/c_2_1.jpg",
+   "triangles": 29545
+  },
+  {
+   "id": "c_3_1",
+   "ix": 3,
+   "iz": 1,
+   "minY": -1.27,
+   "maxY": 63.2,
+   "mesh": "chunks/c_3_1.bin",
+   "ortho": "ortho/c_3_1.jpg",
+   "triangles": 33464
+  },
+  {
+   "id": "c_4_1",
+   "ix": 4,
+   "iz": 1,
+   "minY": -0.01,
+   "maxY": 36.09,
+   "mesh": "chunks/c_4_1.bin",
+   "ortho": "ortho/c_4_1.jpg",
+   "triangles": 36977
+  },
+  {
+   "id": "c_5_1",
+   "ix": 5,
+   "iz": 1,
+   "minY": -0.26,
+   "maxY": 33.46,
+   "mesh": "chunks/c_5_1.bin",
+   "ortho": "ortho/c_5_1.jpg",
+   "triangles": 27497
+  },
+  {
+   "id": "c_6_1",
+   "ix": 6,
+   "iz": 1,
+   "minY": -0.15,
+   "maxY": 30.27,
+   "mesh": "chunks/c_6_1.bin",
+   "ortho": "ortho/c_6_1.jpg",
+   "triangles": 25158
+  },
+  {
+   "id": "c_7_1",
+   "ix": 7,
+   "iz": 1,
+   "minY": 1.12,
+   "maxY": 38.62,
+   "mesh": "chunks/c_7_1.bin",
+   "ortho": "ortho/c_7_1.jpg",
+   "triangles": 17740
+  },
+  {
+   "id": "c_0_2",
+   "ix": 0,
+   "iz": 2,
+   "minY": -8.57,
+   "maxY": 33.83,
+   "mesh": "chunks/c_0_2.bin",
+   "ortho": "ortho/c_0_2.jpg",
+   "triangles": 25978
+  },
+  {
+   "id": "c_1_2",
+   "ix": 1,
+   "iz": 2,
+   "minY": -3.33,
+   "maxY": 43.42,
+   "mesh": "chunks/c_1_2.bin",
+   "ortho": "ortho/c_1_2.jpg",
+   "triangles": 31291
+  },
+  {
+   "id": "c_2_2",
+   "ix": 2,
+   "iz": 2,
+   "minY": -0.14,
+   "maxY": 37.19,
+   "mesh": "chunks/c_2_2.bin",
+   "ortho": "ortho/c_2_2.jpg",
+   "triangles": 25688
+  },
+  {
+   "id": "c_3_2",
+   "ix": 3,
+   "iz": 2,
+   "minY": 0.79,
+   "maxY": 43.05,
+   "mesh": "chunks/c_3_2.bin",
+   "ortho": "ortho/c_3_2.jpg",
+   "triangles": 24749
+  },
+  {
+   "id": "c_4_2",
+   "ix": 4,
+   "iz": 2,
+   "minY": -0.16,
+   "maxY": 110.25,
+   "mesh": "chunks/c_4_2.bin",
+   "ortho": "ortho/c_4_2.jpg",
+   "triangles": 27836
+  },
+  {
+   "id": "c_5_2",
+   "ix": 5,
+   "iz": 2,
+   "minY": -3.24,
+   "maxY": 33.23,
+   "mesh": "chunks/c_5_2.bin",
+   "ortho": "ortho/c_5_2.jpg",
+   "triangles": 27439
+  },
+  {
+   "id": "c_6_2",
+   "ix": 6,
+   "iz": 2,
+   "minY": 0.9,
+   "maxY": 31.89,
+   "mesh": "chunks/c_6_2.bin",
+   "ortho": "ortho/c_6_2.jpg",
+   "triangles": 32093
+  },
+  {
+   "id": "c_7_2",
+   "ix": 7,
+   "iz": 2,
+   "minY": 0.15,
+   "maxY": 51.45,
+   "mesh": "chunks/c_7_2.bin",
+   "ortho": "ortho/c_7_2.jpg",
+   "triangles": 31560
+  },
+  {
+   "id": "c_0_3",
+   "ix": 0,
+   "iz": 3,
+   "minY": -8.49,
+   "maxY": 51.95,
+   "mesh": "chunks/c_0_3.bin",
+   "ortho": "ortho/c_0_3.jpg",
+   "triangles": 12890
+  },
+  {
+   "id": "c_1_3",
+   "ix": 1,
+   "iz": 3,
+   "minY": -3.92,
+   "maxY": 33.88,
+   "mesh": "chunks/c_1_3.bin",
+   "ortho": "ortho/c_1_3.jpg",
+   "triangles": 19090
+  },
+  {
+   "id": "c_2_3",
+   "ix": 2,
+   "iz": 3,
+   "minY": -3.42,
+   "maxY": 39.2,
+   "mesh": "chunks/c_2_3.bin",
+   "ortho": "ortho/c_2_3.jpg",
+   "triangles": 28209
+  },
+  {
+   "id": "c_3_3",
+   "ix": 3,
+   "iz": 3,
+   "minY": 1.23,
+   "maxY": 48.25,
+   "mesh": "chunks/c_3_3.bin",
+   "ortho": "ortho/c_3_3.jpg",
+   "triangles": 22115
+  },
+  {
+   "id": "c_4_3",
+   "ix": 4,
+   "iz": 3,
+   "minY": 0.74,
+   "maxY": 69.0,
+   "mesh": "chunks/c_4_3.bin",
+   "ortho": "ortho/c_4_3.jpg",
+   "triangles": 25987
+  },
+  {
+   "id": "c_5_3",
+   "ix": 5,
+   "iz": 3,
+   "minY": 1.44,
+   "maxY": 40.56,
+   "mesh": "chunks/c_5_3.bin",
+   "ortho": "ortho/c_5_3.jpg",
+   "triangles": 29545
+  },
+  {
+   "id": "c_6_3",
+   "ix": 6,
+   "iz": 3,
+   "minY": -1.87,
+   "maxY": 31.26,
+   "mesh": "chunks/c_6_3.bin",
+   "ortho": "ortho/c_6_3.jpg",
+   "triangles": 26902
+  },
+  {
+   "id": "c_7_3",
+   "ix": 7,
+   "iz": 3,
+   "minY": 0.06,
+   "maxY": 33.08,
+   "mesh": "chunks/c_7_3.bin",
+   "ortho": "ortho/c_7_3.jpg",
+   "triangles": 31760
+  },
+  {
+   "id": "c_0_4",
+   "ix": 0,
+   "iz": 4,
+   "minY": -1.88,
+   "maxY": 38.65,
+   "mesh": "chunks/c_0_4.bin",
+   "ortho": "ortho/c_0_4.jpg",
+   "triangles": 24485
+  },
+  {
+   "id": "c_1_4",
+   "ix": 1,
+   "iz": 4,
+   "minY": -3.81,
+   "maxY": 68.53,
+   "mesh": "chunks/c_1_4.bin",
+   "ortho": "ortho/c_1_4.jpg",
+   "triangles": 27688
+  },
+  {
+   "id": "c_2_4",
+   "ix": 2,
+   "iz": 4,
+   "minY": -3.76,
+   "maxY": 38.13,
+   "mesh": "chunks/c_2_4.bin",
+   "ortho": "ortho/c_2_4.jpg",
+   "triangles": 24316
+  },
+  {
+   "id": "c_3_4",
+   "ix": 3,
+   "iz": 4,
+   "minY": -3.77,
+   "maxY": 38.32,
+   "mesh": "chunks/c_3_4.bin",
+   "ortho": "ortho/c_3_4.jpg",
+   "triangles": 28328
+  },
+  {
+   "id": "c_4_4",
+   "ix": 4,
+   "iz": 4,
+   "minY": -3.42,
+   "maxY": 90.99,
+   "mesh": "chunks/c_4_4.bin",
+   "ortho": "ortho/c_4_4.jpg",
+   "triangles": 25488
+  },
+  {
+   "id": "c_5_4",
+   "ix": 5,
+   "iz": 4,
+   "minY": 0.52,
+   "maxY": 32.26,
+   "mesh": "chunks/c_5_4.bin",
+   "ortho": "ortho/c_5_4.jpg",
+   "triangles": 32313
+  },
+  {
+   "id": "c_6_4",
+   "ix": 6,
+   "iz": 4,
+   "minY": -0.47,
+   "maxY": 81.09,
+   "mesh": "chunks/c_6_4.bin",
+   "ortho": "ortho/c_6_4.jpg",
+   "triangles": 23857
+  },
+  {
+   "id": "c_7_4",
+   "ix": 7,
+   "iz": 4,
+   "minY": 0.68,
+   "maxY": 38.76,
+   "mesh": "chunks/c_7_4.bin",
+   "ortho": "ortho/c_7_4.jpg",
+   "triangles": 20402
+  },
+  {
+   "id": "c_0_5",
+   "ix": 0,
+   "iz": 5,
+   "minY": -1.71,
+   "maxY": 28.39,
+   "mesh": "chunks/c_0_5.bin",
+   "ortho": "ortho/c_0_5.jpg",
+   "triangles": 27875
+  },
+  {
+   "id": "c_1_5",
+   "ix": 1,
+   "iz": 5,
+   "minY": -0.88,
+   "maxY": 33.87,
+   "mesh": "chunks/c_1_5.bin",
+   "ortho": "ortho/c_1_5.jpg",
+   "triangles": 30505
+  },
+  {
+   "id": "c_2_5",
+   "ix": 2,
+   "iz": 5,
+   "minY": 1.1,
+   "maxY": 51.59,
+   "mesh": "chunks/c_2_5.bin",
+   "ortho": "ortho/c_2_5.jpg",
+   "triangles": 27370
+  },
+  {
+   "id": "c_3_5",
+   "ix": 3,
+   "iz": 5,
+   "minY": -3.51,
+   "maxY": 62.93,
+   "mesh": "chunks/c_3_5.bin",
+   "ortho": "ortho/c_3_5.jpg",
+   "triangles": 33360
+  },
+  {
+   "id": "c_4_5",
+   "ix": 4,
+   "iz": 5,
+   "minY": -3.5,
+   "maxY": 54.49,
+   "mesh": "chunks/c_4_5.bin",
+   "ortho": "ortho/c_4_5.jpg",
+   "triangles": 20052
+  },
+  {
+   "id": "c_5_5",
+   "ix": 5,
+   "iz": 5,
+   "minY": -3.72,
+   "maxY": 31.09,
+   "mesh": "chunks/c_5_5.bin",
+   "ortho": "ortho/c_5_5.jpg",
+   "triangles": 14720
+  },
+  {
+   "id": "c_6_5",
+   "ix": 6,
+   "iz": 5,
+   "minY": -3.03,
+   "maxY": 36.36,
+   "mesh": "chunks/c_6_5.bin",
+   "ortho": "ortho/c_6_5.jpg",
+   "triangles": 13558
+  },
+  {
+   "id": "c_7_5",
+   "ix": 7,
+   "iz": 5,
+   "minY": -10.98,
+   "maxY": 28.39,
+   "mesh": "chunks/c_7_5.bin",
+   "ortho": "ortho/c_7_5.jpg",
+   "triangles": 11559
+  },
+  {
+   "id": "c_0_6",
+   "ix": 0,
+   "iz": 6,
+   "minY": -0.36,
+   "maxY": 26.77,
+   "mesh": "chunks/c_0_6.bin",
+   "ortho": "ortho/c_0_6.jpg",
+   "triangles": 23033
+  },
+  {
+   "id": "c_1_6",
+   "ix": 1,
+   "iz": 6,
+   "minY": 1.81,
+   "maxY": 45.66,
+   "mesh": "chunks/c_1_6.bin",
+   "ortho": "ortho/c_1_6.jpg",
+   "triangles": 30267
+  },
+  {
+   "id": "c_2_6",
+   "ix": 2,
+   "iz": 6,
+   "minY": 7.5,
+   "maxY": 55.34,
+   "mesh": "chunks/c_2_6.bin",
+   "ortho": "ortho/c_2_6.jpg",
+   "triangles": 17925
+  },
+  {
+   "id": "c_3_6",
+   "ix": 3,
+   "iz": 6,
+   "minY": 23.08,
+   "maxY": 103.02,
+   "mesh": "chunks/c_3_6.bin",
+   "ortho": "ortho/c_3_6.jpg",
+   "triangles": 25407
+  },
+  {
+   "id": "c_4_6",
+   "ix": 4,
+   "iz": 6,
+   "minY": 4.35,
+   "maxY": 89.85,
+   "mesh": "chunks/c_4_6.bin",
+   "ortho": "ortho/c_4_6.jpg",
+   "triangles": 27189
+  },
+  {
+   "id": "c_5_6",
+   "ix": 5,
+   "iz": 6,
+   "minY": 1.5,
+   "maxY": 62.52,
+   "mesh": "chunks/c_5_6.bin",
+   "ortho": "ortho/c_5_6.jpg",
+   "triangles": 25170
+  },
+  {
+   "id": "c_6_6",
+   "ix": 6,
+   "iz": 6,
+   "minY": 0.99,
+   "maxY": 58.62,
+   "mesh": "chunks/c_6_6.bin",
+   "ortho": "ortho/c_6_6.jpg",
+   "triangles": 27097
+  },
+  {
+   "id": "c_7_6",
+   "ix": 7,
+   "iz": 6,
+   "minY": -1.25,
+   "maxY": 59.78,
+   "mesh": "chunks/c_7_6.bin",
+   "ortho": "ortho/c_7_6.jpg",
+   "triangles": 18701
+  }
+ ],
+ "ground": {
+  "file": "ground.bin",
+  "width": 2000,
+  "height": 1750,
+  "cell": 1.0,
+  "scale": 0.01,
+  "offset": -20.0
+ },
+ "solid": {
+  "file": "solid.bin",
+  "width": 2000,
+  "height": 1750,
+  "cell": 1.0
+ },
+ "minimap": {
+  "file": "minimap.jpg",
+  "width": 1600,
+  "height": 1400
+ },
+ "trees": {
+  "file": "trees.bin",
+  "count": 4822
+ },
+ "water": "water.json",
+ "places": "places.json",
+ "attribution": [
+  {
+   "label": "LiDAR 2023 (DSM/DTM 0,5 m) © Comune di Firenze",
+   "license": "CC BY 4.0",
+   "url": "https://datigis.comune.fi.it/grid/MDS_LIDAR_2023_ASCII.zip"
+  },
+  {
+   "label": "Ortofoto 2017 © Comune di Firenze",
+   "license": "nessuna licenza dichiarata: uso da chiarire con il Comune prima della pubblicazione",
+   "url": "https://tms.comune.fi.it/tiles/service/wmts"
+  },
+  {
+   "label": "© OpenStreetMap contributors",
+   "license": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright"
+  },
+  {
+   "label": "Alberi pubblici © Comune di Firenze",
+   "license": "CC BY 4.0",
+   "url": "https://datigis.comune.fi.it/json/alberi_pubblici.json"
+  }
+ ]
+}

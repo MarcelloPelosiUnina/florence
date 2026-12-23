@@ -1,0 +1,149 @@
+/* Identità: carta d'archivio, pietra serena, cotto. Discreta, la scena resta protagonista. */
+:root {
+  --carta: rgba(246, 241, 230, 0.90);
+  --carta-solida: #f6f1e6;
+  --inchiostro: #2b2621;
+  --inchiostro-2: #5b544b;
+  --serena: #59656a;
+  --cotto: #a5512f;
+  --ocra: #c39445;
+  --linea: rgba(43, 38, 33, 0.18);
+  --ombra: 0 1px 2px rgba(30, 24, 18, 0.10), 0 6px 22px rgba(30, 24, 18, 0.12);
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "Georgia", serif;
+  --sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #d9d4c8; color: var(--inchiostro); font: 13px/1.4 var(--sans); }
+#scene { position: fixed; inset: 0; width: 100%; height: 100%; display: block; outline: none; cursor: grab; }
+body.mode-piedi #scene, body.mode-drone #scene { cursor: crosshair; }
+body.dragging #scene { cursor: grabbing; }
+button { font: inherit; color: inherit; }
+kbd { font: 11px/1 var(--sans); padding: 2px 5px 3px; border: 1px solid var(--linea); border-bottom-width: 2px; border-radius: 3px; background: rgba(255,255,255,.55); }
+[hidden] { display: none !important; }
+
+/* ---------- marchio */
+#brand { position: fixed; top: 16px; left: 18px; pointer-events: none; text-shadow: 0 1px 8px rgba(246,241,230,.7); }
+.wordmark { font: italic 400 26px/1 var(--serif); letter-spacing: .01em; color: var(--inchiostro); }
+.wordmark::after { content: ""; display: block; width: 26px; height: 2px; margin-top: 6px; background: var(--cotto); }
+.sub { margin-top: 5px; font: 11px/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--inchiostro-2); }
+
+/* ---------- modalità */
+#modes { position: fixed; top: 14px; left: 50%; transform: translateX(-50%); display: flex; background: var(--carta); border: 1px solid var(--linea); box-shadow: var(--ombra); border-radius: 2px; backdrop-filter: blur(6px); }
+#modes button { border: 0; background: none; padding: 9px 16px 8px; cursor: pointer; font: 14px/1 var(--serif); letter-spacing: .02em; position: relative; color: var(--inchiostro-2); }
+#modes button + button { border-left: 1px solid var(--linea); }
+#modes button .k { font: 10px/1 var(--sans); color: var(--inchiostro-2); opacity: .6; margin-right: 6px; vertical-align: 1px; }
+#modes button[aria-selected="true"] { color: var(--inchiostro); }
+#modes button[aria-selected="true"]::after { content: ""; position: absolute; left: 14px; right: 14px; bottom: 2px; height: 2px; background: var(--cotto); }
+#modes button:hover { color: var(--inchiostro); background: rgba(255,255,255,.35); }
+
+/* ---------- strumenti */
+#tools { position: fixed; top: 14px; right: 16px; display: flex; gap: 0; background: var(--carta); border: 1px solid var(--linea); box-shadow: var(--ombra); border-radius: 2px; backdrop-filter: blur(6px); }
+#tools button { display: flex; align-items: center; gap: 6px; border: 0; background: none; padding: 7px 11px; cursor: pointer; font-size: 12.5px; color: var(--inchiostro-2); }
+#tools button + button { border-left: 1px solid var(--linea); }
+#tools button:hover, #tools button.on { color: var(--inchiostro); background: rgba(255,255,255,.4); }
+#tools button.on { box-shadow: inset 0 -2px 0 var(--cotto); }
+#tools svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+
+#compass { position: fixed; top: 62px; right: 16px; width: 54px; height: 54px; padding: 0; border: 1px solid var(--linea); border-radius: 50%; background: var(--carta); box-shadow: var(--ombra); cursor: pointer; backdrop-filter: blur(6px); }
+#compass svg { width: 100%; height: 100%; display: block; }
+#compass .ring { fill: none; stroke: var(--linea); stroke-width: 1; }
+#compass .north { fill: var(--cotto); }
+#compass .south { fill: var(--serena); opacity: .55; }
+#compass text { font: 600 10px var(--sans); fill: var(--inchiostro); }
+#compass:hover .ring { stroke: var(--cotto); }
+
+/* ---------- pannelli */
+.panel { position: fixed; top: 62px; right: 80px; width: 320px; max-height: calc(100vh - 140px); display: flex; flex-direction: column; background: var(--carta); border: 1px solid var(--linea); box-shadow: var(--ombra); border-radius: 2px; backdrop-filter: blur(8px); padding: 12px 14px 12px; }
+.panel.small { width: 290px; }
+.panel.sheet { width: 440px; right: 50%; transform: translateX(50%); top: 70px; max-height: calc(100vh - 120px); overflow: auto; }
+.panel header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 8px; }
+.panel h2 { margin: 0; font: italic 400 19px/1.1 var(--serif); }
+.panel .close { border: 0; background: none; font-size: 20px; line-height: 1; cursor: pointer; color: var(--inchiostro-2); padding: 0 2px; }
+.panel .note { margin: 10px 0 0; color: var(--inchiostro-2); font-size: 12px; }
+#placeSearch { width: 100%; padding: 7px 9px; border: 1px solid var(--linea); border-radius: 2px; background: rgba(255,255,255,.7); font: 13px var(--sans); outline: none; }
+#placeSearch:focus { border-color: var(--cotto); }
+#placeList { list-style: none; margin: 8px -6px 0; padding: 0; overflow: auto; flex: 1; min-height: 60px; }
+#placeList li { display: flex; align-items: baseline; gap: 8px; padding: 6px 8px; cursor: pointer; border-radius: 2px; }
+#placeList li:hover, #placeList li.sel { background: rgba(165, 81, 47, .09); }
+#placeList li .n { font: 14px/1.25 var(--serif); flex: 1; }
+#placeList li .t { font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--inchiostro-2); }
+#placeList li.r1 .n::before { content: "◆"; color: var(--cotto); font-size: 8px; margin-right: 6px; vertical-align: 2px; }
+#placeList li.sep { cursor: default; padding: 10px 8px 2px; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--inchiostro-2); }
+#placeList li.sep:hover { background: none; }
+.toggle { margin-top: 8px; display: flex; gap: 7px; align-items: center; color: var(--inchiostro-2); font-size: 12px; cursor: pointer; }
+.toggle input { accent-color: var(--cotto); }
+
+#timeRange { width: 100%; accent-color: var(--cotto); margin: 6px 0 2px; }
+.scale { display: flex; justify-content: space-between; font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--inchiostro-2); }
+.choices { display: flex; border: 1px solid var(--linea); border-radius: 2px; }
+.choices button { flex: 1; border: 0; background: none; padding: 8px 0; cursor: pointer; font: 14px var(--serif); color: var(--inchiostro-2); }
+.choices button + button { border-left: 1px solid var(--linea); }
+.choices button.on { color: var(--inchiostro); box-shadow: inset 0 -2px 0 var(--cotto); background: rgba(255,255,255,.45); }
+
+#helpList { display: grid; grid-template-columns: max-content 1fr; gap: 7px 16px; margin: 4px 0 0; }
+#helpList dt { text-align: right; white-space: nowrap; }
+#helpList dd { margin: 0; color: var(--inchiostro-2); }
+#creditList { list-style: none; padding: 0; margin: 0; }
+#creditList li { padding: 7px 0; border-bottom: 1px solid var(--linea); }
+#creditList li .l { font: 14px/1.3 var(--serif); }
+#creditList li .m { font-size: 11.5px; color: var(--inchiostro-2); }
+#creditList a { color: var(--cotto); }
+
+/* ---------- minimappa */
+#minimap { position: fixed; left: 16px; bottom: 16px; padding: 5px; background: var(--carta); border: 1px solid var(--linea); box-shadow: var(--ombra); border-radius: 2px; cursor: crosshair; }
+#minimap canvas { display: block; width: 232px; height: 203px; }
+#minimap.min canvas { width: 116px; height: 101px; }
+#minimapToggle { position: absolute; top: -10px; right: -10px; width: 20px; height: 20px; border-radius: 50%; border: 1px solid var(--linea); background: var(--carta-solida); line-height: 16px; padding: 0; cursor: pointer; color: var(--inchiostro-2); }
+
+/* ---------- etichette nella scena */
+#labels { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }
+.lbl { position: absolute; left: 0; top: 0; transform-origin: 0 100%; white-space: nowrap; will-change: transform, opacity; transition: opacity .25s; }
+.lbl .txt { display: block; transform: translate(-50%, -100%); padding-bottom: 14px; font: 14px/1.1 var(--serif); letter-spacing: .02em; color: #fbf7ee; text-shadow: 0 0 3px rgba(30,22,14,.9), 0 0 10px rgba(30,22,14,.55); }
+.lbl .txt::after { content: ""; position: absolute; left: 50%; bottom: 0; width: 1px; height: 11px; background: rgba(251,247,238,.85); box-shadow: 0 0 2px rgba(30,22,14,.8); }
+.lbl.r1 .txt { font-size: 15px; font-weight: 600; letter-spacing: .03em; }
+.lbl.r2 .txt { padding-bottom: 7px; font: 500 10.5px/1.1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: #f1e9da; text-shadow: 0 0 2px rgba(30,22,14,.95), 0 0 6px rgba(30,22,14,.6); }
+.lbl.r2 .txt::after { width: 3px; height: 3px; bottom: 0; margin-left: -1px; border-radius: 50%; background: rgba(241,233,218,.9); }
+.lbl { pointer-events: auto; cursor: pointer; }
+
+#marker { position: fixed; left: 0; top: 0; width: 18px; height: 18px; margin: -9px 0 0 -9px; border: 2px solid var(--cotto); border-radius: 50%; box-shadow: 0 0 0 2px rgba(251,247,238,.8); pointer-events: none; }
+#marker::after { content: "qui a piedi: 2"; position: absolute; left: 22px; top: -2px; white-space: nowrap; font: 11px var(--sans); color: #fbf7ee; text-shadow: 0 0 3px rgba(0,0,0,.8); }
+#crosshair { position: fixed; left: 50%; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; pointer-events: none; }
+#crosshair::before, #crosshair::after { content: ""; position: absolute; background: rgba(251,247,238,.85); box-shadow: 0 0 2px rgba(0,0,0,.6); }
+#crosshair::before { left: 6px; top: 0; width: 2px; height: 14px; }
+#crosshair::after { top: 6px; left: 0; width: 14px; height: 2px; }
+
+#hint { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); max-width: min(680px, 70vw); padding: 7px 14px; background: var(--carta); border: 1px solid var(--linea); box-shadow: var(--ombra); border-radius: 2px; font-size: 12.5px; color: var(--inchiostro-2); opacity: 0; transition: opacity .6s; pointer-events: none; text-align: center; }
+#hint.show { opacity: 1; }
+#progress { position: fixed; right: 16px; bottom: 16px; display: flex; align-items: center; gap: 8px; padding: 6px 10px; background: var(--carta); border: 1px solid var(--linea); border-radius: 2px; font-size: 11.5px; color: var(--inchiostro-2); }
+#progress .bar { width: 90px; height: 3px; background: var(--linea); }
+#progress .bar i { display: block; height: 100%; width: 0; background: var(--cotto); transition: width .3s; }
+#stats { position: fixed; right: 16px; bottom: 50px; padding: 4px 8px; background: rgba(0,0,0,.55); color: #eee; font: 11px/1.3 ui-monospace, Consolas, monospace; white-space: pre; }
+
+/* ---------- caricamento */
+body.loading #tools, body.loading #modes, body.loading #compass, body.loading #minimap, body.loading #brand, body.loading #labels { visibility: hidden; }
+#loading { position: fixed; inset: 0; display: grid; place-items: center; background: radial-gradient(ellipse at 50% 45%, rgba(246,241,230,.80), rgba(226,219,204,.94)); transition: opacity .8s; }
+#loading.gone { opacity: 0; pointer-events: none; }
+#loading .card { width: min(420px, 86vw); text-align: center; }
+#loading .wordmark { font-size: 54px; }
+#loading .wordmark::after { margin: 12px auto 0; width: 40px; }
+#loading .sub { margin-top: 12px; font-size: 11.5px; }
+#loading .bar { margin: 34px auto 10px; width: 100%; height: 2px; background: var(--linea); }
+#loading .bar i { display: block; height: 100%; width: 0; background: var(--cotto); transition: width .25s; }
+#loadText { font-size: 12px; color: var(--inchiostro-2); min-height: 17px; }
+#enterBtn { margin-top: 22px; padding: 10px 34px; border: 1px solid var(--inchiostro); background: none; font: 16px var(--serif); letter-spacing: .06em; cursor: pointer; border-radius: 2px; }
+#enterBtn:not(:disabled):hover { background: var(--inchiostro); color: var(--carta-solida); }
+#enterBtn:disabled { opacity: .35; cursor: default; }
+#loading .fine { margin-top: 22px; font-size: 11.5px; color: var(--inchiostro-2); }
+.noscript { position: fixed; inset: 0; display: grid; place-items: center; font: 16px var(--serif); }
+#loading .err { color: var(--cotto); }
+
+@media (max-width: 760px) {
+  #brand .sub { display: none; }
+  #tools span { display: none; }
+  #modes { top: auto; bottom: 14px; }
+  #hint { bottom: 64px; }
+  .panel, .panel.small { right: 10px; left: 10px; width: auto; top: 120px; }
+  .panel.sheet { transform: none; right: 10px; left: 10px; width: auto; }
+  #minimap canvas { width: 140px; height: 122px; }
+  #brand .wordmark { font-size: 21px; }
+}

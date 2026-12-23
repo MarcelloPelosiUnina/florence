@@ -1,0 +1,4700 @@
+[
+{
+"name": "Cattedrale di Santa Maria del Fiore",
+"kind": "church",
+"x": 113.2,
+"y": 3.52,
+"z": -275.1,
+"height": 114.0,
+"rank": 1
+},
+{
+"name": "Campanile di Giotto",
+"kind": "tower",
+"x": 39.1,
+"y": 3.12,
+"z": -242.0,
+"height": 89.1,
+"rank": 1
+},
+{
+"name": "Palazzo del Bargello",
+"kind": "museum",
+"x": 252.6,
+"y": 3.02,
+"z": 26.6,
+"height": 55.1,
+"rank": 1
+},
+{
+"name": "Basilica di Santo Spirito",
+"kind": "church",
+"x": -537.5,
+"y": 3.14,
+"z": 374.0,
+"height": 47.4,
+"rank": 1
+},
+{
+"name": "Piazza della Signoria",
+"kind": "square",
+"x": 60.5,
+"y": 5.05,
+"z": 110.7,
+"height": 42.5,
+"rank": 1
+},
+{
+"name": "Palazzo Pitti",
+"kind": "palace",
+"x": -393.0,
+"y": 13.15,
+"z": 634.1,
+"height": 40.9,
+"rank": 1
+},
+{
+"name": "Battistero di San Giovanni",
+"kind": "church",
+"x": -14.5,
+"y": 2.89,
+"z": -273.8,
+"height": 39.8,
+"rank": 1
+},
+{
+"name": "Basilica di Santa Croce",
+"kind": "church",
+"x": 632.5,
+"y": 2.74,
+"z": 238.7,
+"height": 39.1,
+"rank": 1
+},
+{
+"name": "Palazzo Vecchio",
+"kind": "palace",
+"x": 129.1,
+"y": 5.81,
+"z": 159.6,
+"height": 38.2,
+"rank": 1
+},
+{
+"name": "Basilica di San Lorenzo",
+"kind": "church",
+"x": -103.2,
+"y": 3.81,
+"z": -466.5,
+"height": 37.4,
+"rank": 1
+},
+{
+"name": "Basilica della Santissima Annunziata",
+"kind": "church",
+"x": 484.6,
+"y": 4.87,
+"z": -719.8,
+"height": 37.3,
+"rank": 1
+},
+{
+"name": "Galleria degli Uffizi",
+"kind": "museum",
+"x": 64.2,
+"y": 4.66,
+"z": 251.7,
+"height": 34.6,
+"rank": 1
+},
+{
+"name": "Basilica di Santa Maria Novella",
+"kind": "church",
+"x": -474.3,
+"y": 0.57,
+"z": -433.7,
+"height": 30.9,
+"rank": 1
+},
+{
+"name": "Ponte Vecchio",
+"kind": "bridge",
+"x": -152.0,
+"y": -3.41,
+"z": 300.5,
+"height": 21.0,
+"rank": 1
+},
+{
+"name": "Piazza della Repubblica",
+"kind": "square",
+"x": -92.4,
+"y": 4.46,
+"z": -89.7,
+"height": 10.0,
+"rank": 1
+},
+{
+"name": "Museo della Misericordia",
+"kind": "museum",
+"x": 33.5,
+"y": 3.8,
+"z": -209.9,
+"height": 87.1,
+"rank": 2
+},
+{
+"name": "Cripta di Santa Reparata",
+"kind": "museum",
+"x": 67.1,
+"y": 3.88,
+"z": -259.3,
+"height": 86.7,
+"rank": 2
+},
+{
+"name": "Piazza del Duomo",
+"kind": "square",
+"x": 20.7,
+"y": 2.69,
+"z": -275.2,
+"height": 86.0,
+"rank": 2
+},
+{
+"name": "Badia Fiorentina",
+"kind": "church",
+"x": 197.5,
+"y": 3.86,
+"z": 15.1,
+"height": 65.7,
+"rank": 2
+},
+{
+"name": "Cappella dei Principi",
+"kind": "church",
+"x": -154.8,
+"y": 2.0,
+"z": -478.1,
+"height": 62.1,
+"rank": 2
+},
+{
+"name": "Cappelle Medicee",
+"kind": "museum",
+"x": -154.4,
+"y": 2.01,
+"z": -478.3,
+"height": 62.1,
+"rank": 2
+},
+{
+"name": "Piazzale degli Uffizi",
+"kind": "square",
+"x": 42.9,
+"y": 3.95,
+"z": 241.7,
+"height": 55.1,
+"rank": 2
+},
+{
+"name": "Tempio Maggiore Israelitico - Sinagoga",
+"kind": "church",
+"x": 896.6,
+"y": 3.77,
+"z": -250.9,
+"height": 52.6,
+"rank": 2
+},
+{
+"name": "Chiesa di San Frediano in Cestello",
+"kind": "church",
+"x": -892.8,
+"y": 0.11,
+"z": 103.3,
+"height": 51.9,
+"rank": 2
+},
+{
+"name": "Gabinetto dei Disegni e delle Stampe degli Uffizi",
+"kind": "museum",
+"x": 89.7,
+"y": 1.99,
+"z": 209.8,
+"height": 48.8,
+"rank": 2
+},
+{
+"name": "Palazzo Fagni-Da Diacceto",
+"kind": "palace",
+"x": 171.6,
+"y": 2.14,
+"z": 244.3,
+"height": 47.8,
+"rank": 2
+},
+{
+"name": "Statua Dante Alighieri",
+"kind": "monument",
+"x": 582.1,
+"y": 3.18,
+"z": 187.2,
+"height": 46.8,
+"rank": 2
+},
+{
+"name": "Chiesa di San Niccolò Oltrarno",
+"kind": "church",
+"x": 505.2,
+"y": 3.14,
+"z": 660.7,
+"height": 45.6,
+"rank": 2
+},
+{
+"name": "Museo Ebraico di Firenze",
+"kind": "museum",
+"x": 868.7,
+"y": 3.66,
+"z": -267.5,
+"height": 45.1,
+"rank": 2
+},
+{
+"name": "Torre San Niccolò",
+"kind": "tower",
+"x": 802.4,
+"y": 3.73,
+"z": 667.1,
+"height": 44.8,
+"rank": 2
+},
+{
+"name": "Ognissanti",
+"kind": "church",
+"x": -732.1,
+"y": -0.56,
+"z": -193.5,
+"height": 44.0,
+"rank": 2
+},
+{
+"name": "Chiesa di Orsanmichele",
+"kind": "church",
+"x": -9.0,
+"y": 5.42,
+"z": -3.4,
+"height": 43.3,
+"rank": 2
+},
+{
+"name": "Palazzo dell'Arte della Lana",
+"kind": "museum",
+"x": -42.7,
+"y": 4.7,
+"z": -3.6,
+"height": 43.3,
+"rank": 2
+},
+{
+"name": "Museo di Orsanmichele",
+"kind": "museum",
+"x": 4.2,
+"y": 5.5,
+"z": 0.5,
+"height": 43.1,
+"rank": 2
+},
+{
+"name": "Chiesa di San Carlo dei Lombardi",
+"kind": "church",
+"x": 29.1,
+"y": 5.42,
+"z": 0.3,
+"height": 42.5,
+"rank": 2
+},
+{
+"name": "Galleria Palatina",
+"kind": "museum",
+"x": -394.1,
+"y": 12.87,
+"z": 648.1,
+"height": 40.9,
+"rank": 2
+},
+{
+"name": "Palazzo delle Poste",
+"kind": "palace",
+"x": -156.6,
+"y": 2.62,
+"z": 10.8,
+"height": 40.4,
+"rank": 2
+},
+{
+"name": "Piazza dei Davanzati",
+"kind": "square",
+"x": -193.8,
+"y": 3.24,
+"z": 33.2,
+"height": 40.4,
+"rank": 2
+},
+{
+"name": "Piazza San Giovanni",
+"kind": "square",
+"x": -27.5,
+"y": 2.93,
+"z": -272.0,
+"height": 39.8,
+"rank": 2
+},
+{
+"name": "Basilica di Santa Maria del Carmine",
+"kind": "church",
+"x": -896.8,
+"y": 0.55,
+"z": 344.5,
+"height": 39.7,
+"rank": 2
+},
+{
+"name": "Cappella Brancacci",
+"kind": "museum",
+"x": -914.5,
+"y": 0.51,
+"z": 350.4,
+"height": 39.7,
+"rank": 2
+},
+{
+"name": "Chiesa dei Santi Michele e Gaetano",
+"kind": "church",
+"x": -275.2,
+"y": 2.57,
+"z": -185.0,
+"height": 39.1,
+"rank": 2
+},
+{
+"name": "Palazzo Sertini",
+"kind": "palace",
+"x": -255.0,
+"y": 2.76,
+"z": -156.3,
+"height": 39.1,
+"rank": 2
+},
+{
+"name": "Piazza Madonna degli Aldobrandini",
+"kind": "square",
+"x": -198.2,
+"y": 1.47,
+"z": -459.8,
+"height": 39.1,
+"rank": 2
+},
+{
+"name": "Basilica di Santa Trinita",
+"kind": "church",
+"x": -352.0,
+"y": 1.54,
+"z": 71.2,
+"height": 37.9,
+"rank": 2
+},
+{
+"name": "Loggia dei Lanzi",
+"kind": "monument",
+"x": 38.3,
+"y": 4.62,
+"z": 164.0,
+"height": 37.8,
+"rank": 2
+},
+{
+"name": "Cappella de' Pazzi",
+"kind": "museum",
+"x": 629.6,
+"y": 1.76,
+"z": 283.3,
+"height": 37.0,
+"rank": 2
+},
+{
+"name": "San Giuseppe",
+"kind": "church",
+"x": 836.6,
+"y": 2.39,
+"z": 268.9,
+"height": 36.6,
+"rank": 2
+},
+{
+"name": "Largo Piero Bargellini",
+"kind": "square",
+"x": 631.3,
+"y": 1.84,
+"z": 200.9,
+"height": 36.2,
+"rank": 2
+},
+{
+"name": "Corridoio Vasariano",
+"kind": "museum",
+"x": 51.1,
+"y": 4.83,
+"z": 253.3,
+"height": 36.0,
+"rank": 2
+},
+{
+"name": "Chiesa di San Paolino",
+"kind": "church",
+"x": -598.6,
+"y": 0.73,
+"z": -199.2,
+"height": 35.9,
+"rank": 2
+},
+{
+"name": "Palazzo Rinuccini",
+"kind": "palace",
+"x": 117.8,
+"y": 5.04,
+"z": 22.8,
+"height": 35.3,
+"rank": 2
+},
+{
+"name": "Gucci Museum",
+"kind": "museum",
+"x": 135.2,
+"y": 4.75,
+"z": 103.7,
+"height": 35.2,
+"rank": 2
+},
+{
+"name": "Museo di Santa Maria Novella",
+"kind": "museum",
+"x": -499.9,
+"y": -0.24,
+"z": -389.9,
+"height": 35.1,
+"rank": 2
+},
+{
+"name": "La Specola",
+"kind": "museum",
+"x": -626.5,
+"y": 3.36,
+"z": 695.4,
+"height": 34.7,
+"rank": 2
+},
+{
+"name": "Palazzo Bartolini-Torrigiani",
+"kind": "palace",
+"x": -247.3,
+"y": 2.58,
+"z": 68.1,
+"height": 34.5,
+"rank": 2
+},
+{
+"name": "Palazzo Strozzi",
+"kind": "palace",
+"x": -254.3,
+"y": 3.49,
+"z": -58.8,
+"height": 34.5,
+"rank": 2
+},
+{
+"name": "Piazza San Lorenzo",
+"kind": "square",
+"x": -84.1,
+"y": 2.66,
+"z": -490.4,
+"height": 34.4,
+"rank": 2
+},
+{
+"name": "Chiesa di San Jacopo Soprarno",
+"kind": "church",
+"x": -347.7,
+"y": 1.21,
+"z": 287.3,
+"height": 34.2,
+"rank": 2
+},
+{
+"name": "Piazza degli Strozzi",
+"kind": "square",
+"x": -233.7,
+"y": 3.16,
+"z": -47.3,
+"height": 34.1,
+"rank": 2
+},
+{
+"name": "Palazzo Altoviti Sangalletti",
+"kind": "palace",
+"x": -284.7,
+"y": 3.47,
+"z": -12.1,
+"height": 34.0,
+"rank": 2
+},
+{
+"name": "Palazzo Gherardi Uguccioni",
+"kind": "palace",
+"x": -319.0,
+"y": 2.63,
+"z": -33.0,
+"height": 34.0,
+"rank": 2
+},
+{
+"name": "Palazzo Vecchietti",
+"kind": "palace",
+"x": -176.8,
+"y": 3.74,
+"z": -108.9,
+"height": 34.0,
+"rank": 2
+},
+{
+"name": "Piazza dei Cavalleggeri",
+"kind": "square",
+"x": 581.8,
+"y": 3.31,
+"z": 424.6,
+"height": 33.6,
+"rank": 2
+},
+{
+"name": "Palazzo Beccanugi",
+"kind": "palace",
+"x": -325.4,
+"y": 2.34,
+"z": -175.8,
+"height": 33.4,
+"rank": 2
+},
+{
+"name": "Palazzo Piccioli",
+"kind": "palace",
+"x": -357.1,
+"y": 2.25,
+"z": 118.3,
+"height": 33.4,
+"rank": 2
+},
+{
+"name": "Torre dei Gianfigliazzi",
+"kind": "tower",
+"x": -353.5,
+"y": 1.98,
+"z": 96.8,
+"height": 33.4,
+"rank": 2
+},
+{
+"name": "Torre dei Ghiberti",
+"kind": "tower",
+"x": 69.4,
+"y": 4.29,
+"z": -97.2,
+"height": 33.3,
+"rank": 2
+},
+{
+"name": "Oratorio di San Pierino",
+"kind": "church",
+"x": 515.3,
+"y": 5.28,
+"z": -715.8,
+"height": 33.0,
+"rank": 2
+},
+{
+"name": "Torre dei Foresi",
+"kind": "tower",
+"x": -209.2,
+"y": 2.9,
+"z": 51.3,
+"height": 32.8,
+"rank": 2
+},
+{
+"name": "Chiesa di San Giovannino degli Scolopi",
+"kind": "church",
+"x": 15.4,
+"y": 3.2,
+"z": -458.6,
+"height": 32.7,
+"rank": 2
+},
+{
+"name": "Palazzo Davanzati",
+"kind": "museum",
+"x": -179.3,
+"y": 3.21,
+"z": 75.0,
+"height": 32.6,
+"rank": 2
+},
+{
+"name": "Museo Salvatore Ferragamo",
+"kind": "museum",
+"x": -315.8,
+"y": 1.92,
+"z": 101.1,
+"height": 32.1,
+"rank": 2
+},
+{
+"name": "Palazzo Spini Feroni",
+"kind": "palace",
+"x": -321.7,
+"y": 1.94,
+"z": 117.9,
+"height": 32.1,
+"rank": 2
+},
+{
+"name": "Palazzo dello Strozzino",
+"kind": "palace",
+"x": -224.2,
+"y": 3.6,
+"z": -15.8,
+"height": 32.1,
+"rank": 2
+},
+{
+"name": "Piazza Santa Trinita",
+"kind": "square",
+"x": -310.4,
+"y": 1.51,
+"z": 75.3,
+"height": 32.1,
+"rank": 2
+},
+{
+"name": "Basilica di San Marco",
+"kind": "church",
+"x": 288.5,
+"y": 5.31,
+"z": -864.9,
+"height": 32.0,
+"rank": 2
+},
+{
+"name": "Palazzo Gondi",
+"kind": "palace",
+"x": 180.8,
+"y": 3.11,
+"z": 107.8,
+"height": 31.9,
+"rank": 2
+},
+{
+"name": "Palazzo Sassetti",
+"kind": "palace",
+"x": -174.2,
+"y": 3.56,
+"z": -52.1,
+"height": 31.9,
+"rank": 2
+},
+{
+"name": "Torre dei della Bella",
+"kind": "tower",
+"x": 66.4,
+"y": 4.83,
+"z": -29.2,
+"height": 31.9,
+"rank": 2
+},
+{
+"name": "Chiesa di San Giorgio alla Costa",
+"kind": "church",
+"x": 0.5,
+"y": 30.51,
+"z": 598.0,
+"height": 31.8,
+"rank": 2
+},
+{
+"name": "Palazzo del Circolo dell'Unione",
+"kind": "palace",
+"x": -320.3,
+"y": 2.79,
+"z": -9.0,
+"height": 31.8,
+"rank": 2
+},
+{
+"name": "Piazza d'Ognissanti",
+"kind": "square",
+"x": -779.3,
+"y": -0.27,
+"z": -143.1,
+"height": 31.6,
+"rank": 2
+},
+{
+"name": "Palazzo Da Magnale",
+"kind": "palace",
+"x": -457.7,
+"y": 1.35,
+"z": -206.2,
+"height": 31.5,
+"rank": 2
+},
+{
+"name": "Palazzo dei Veliti",
+"kind": "palace",
+"x": 91.1,
+"y": 2.64,
+"z": 278.1,
+"height": 31.5,
+"rank": 2
+},
+{
+"name": "Palazzo Medici Riccardi",
+"kind": "palace",
+"x": 30.3,
+"y": 3.45,
+"z": -512.4,
+"height": 31.0,
+"rank": 2
+},
+{
+"name": "Palazzo Minerbetti",
+"kind": "palace",
+"x": -323.6,
+"y": 2.32,
+"z": 32.9,
+"height": 30.7,
+"rank": 2
+},
+{
+"name": "Palazzo Pola e Todescan",
+"kind": "palace",
+"x": -145.1,
+"y": 3.59,
+"z": -180.2,
+"height": 30.7,
+"rank": 2
+},
+{
+"name": "Palazzo Strozzi del Poeta",
+"kind": "palace",
+"x": -316.7,
+"y": 2.83,
+"z": 7.9,
+"height": 30.7,
+"rank": 2
+},
+{
+"name": "Pellicceria",
+"kind": "square",
+"x": -124.5,
+"y": 3.96,
+"z": 75.0,
+"height": 30.7,
+"rank": 2
+},
+{
+"name": "Piazza di Parte Guelfa",
+"kind": "square",
+"x": -125.2,
+"y": 4.28,
+"z": 104.7,
+"height": 30.7,
+"rank": 2
+},
+{
+"name": "Palazzo Pazzi",
+"kind": "palace",
+"x": 243.3,
+"y": 4.07,
+"z": -76.0,
+"height": 30.6,
+"rank": 2
+},
+{
+"name": "Art Athletic Center, Museo Storico degli Attrezzi Sportivi Walter Rontani",
+"kind": "museum",
+"x": -524.0,
+"y": 2.83,
+"z": 570.5,
+"height": 30.5,
+"rank": 2
+},
+{
+"name": "Palazzo Medici Tornaquinci",
+"kind": "palace",
+"x": -287.6,
+"y": 3.09,
+"z": 12.6,
+"height": 30.5,
+"rank": 2
+},
+{
+"name": "Palazzo Portinari-Salviati",
+"kind": "palace",
+"x": 165.7,
+"y": 3.23,
+"z": -115.8,
+"height": 30.4,
+"rank": 2
+},
+{
+"name": "Palazzo della Marescialla",
+"kind": "palace",
+"x": -690.4,
+"y": -0.06,
+"z": -78.0,
+"height": 30.4,
+"rank": 2
+},
+{
+"name": "Museo Galileo - Istituto e Museo di Storia della Scienza",
+"kind": "museum",
+"x": 71.7,
+"y": 3.42,
+"z": 333.4,
+"height": 30.3,
+"rank": 2
+},
+{
+"name": "Palazzo Vivarelli Colonna",
+"kind": "palace",
+"x": 898.5,
+"y": 2.57,
+"z": 118.2,
+"height": 30.3,
+"rank": 2
+},
+{
+"name": "Palazzo della Banca d'Italia",
+"kind": "palace",
+"x": 312.9,
+"y": 3.54,
+"z": -188.0,
+"height": 30.2,
+"rank": 2
+},
+{
+"name": "Museo Nazionale Alinari della Fotografia",
+"kind": "museum",
+"x": -513.2,
+"y": 1.18,
+"z": -247.9,
+"height": 30.1,
+"rank": 2
+},
+{
+"name": "Chiesa evangelica dei fratelli",
+"kind": "church",
+"x": 247.1,
+"y": 2.86,
+"z": 61.3,
+"height": 30.0,
+"rank": 2
+},
+{
+"name": "Palazzo Larderel",
+"kind": "palace",
+"x": -325.0,
+"y": 2.47,
+"z": -160.1,
+"height": 30.0,
+"rank": 2
+},
+{
+"name": "Torre dei Visdomini",
+"kind": "tower",
+"x": 63.9,
+"y": 4.25,
+"z": -177.1,
+"height": 30.0,
+"rank": 2
+},
+{
+"name": "Chiesa dei Santi Apostoli",
+"kind": "church",
+"x": -236.6,
+"y": 1.23,
+"z": 169.6,
+"height": 29.9,
+"rank": 2
+},
+{
+"name": "Piazza del Limbo",
+"kind": "square",
+"x": -249.2,
+"y": 0.34,
+"z": 157.1,
+"height": 29.9,
+"rank": 2
+},
+{
+"name": "Museo diocesano di Santo Stefano al Ponte",
+"kind": "museum",
+"x": -81.1,
+"y": 3.56,
+"z": 228.9,
+"height": 29.6,
+"rank": 2
+},
+{
+"name": "Palazzo Alberti",
+"kind": "palace",
+"x": 391.6,
+"y": 1.79,
+"z": 280.5,
+"height": 29.6,
+"rank": 2
+},
+{
+"name": "Palazzo Uguccioni",
+"kind": "palace",
+"x": 102.3,
+"y": 5.76,
+"z": 73.0,
+"height": 29.5,
+"rank": 2
+},
+{
+"name": "Piazza San Pier Maggiore",
+"kind": "square",
+"x": 503.8,
+"y": 3.67,
+"z": -91.7,
+"height": 29.5,
+"rank": 2
+},
+{
+"name": "Saint James",
+"kind": "church",
+"x": -982.7,
+"y": -0.53,
+"z": -632.2,
+"height": 29.3,
+"rank": 2
+},
+{
+"name": "Palazzo Mondragone",
+"kind": "palace",
+"x": -331.7,
+"y": 1.91,
+"z": -319.4,
+"height": 29.2,
+"rank": 2
+},
+{
+"name": "Palazzo Tornabuoni",
+"kind": "palace",
+"x": -280.4,
+"y": 2.84,
+"z": -120.6,
+"height": 29.2,
+"rank": 2
+},
+{
+"name": "Palazzo Venturi",
+"kind": "palace",
+"x": -299.1,
+"y": 1.84,
+"z": -315.3,
+"height": 29.1,
+"rank": 2
+},
+{
+"name": "Torre degli Alberti",
+"kind": "tower",
+"x": 380.9,
+"y": 1.7,
+"z": 296.4,
+"height": 29.0,
+"rank": 2
+},
+{
+"name": "Palazzo Adorni Braccesi",
+"kind": "palace",
+"x": -310.1,
+"y": 2.07,
+"z": -247.3,
+"height": 28.8,
+"rank": 2
+},
+{
+"name": "Palazzo Franceschi",
+"kind": "palace",
+"x": -300.7,
+"y": 2.14,
+"z": -257.7,
+"height": 28.8,
+"rank": 2
+},
+{
+"name": "Palazzo Ginori",
+"kind": "palace",
+"x": -280.3,
+"y": 2.23,
+"z": -274.5,
+"height": 28.8,
+"rank": 2
+},
+{
+"name": "Palazzo Pasquali",
+"kind": "palace",
+"x": -282.9,
+"y": 2.27,
+"z": -237.2,
+"height": 28.8,
+"rank": 2
+},
+{
+"name": "Chiesa di Santa Maria di Candeli",
+"kind": "church",
+"x": 687.9,
+"y": 3.66,
+"z": -374.9,
+"height": 28.5,
+"rank": 2
+},
+{
+"name": "Palazzo Caccini",
+"kind": "palace",
+"x": 617.1,
+"y": 3.78,
+"z": -320.3,
+"height": 28.5,
+"rank": 2
+},
+{
+"name": "Palazzo Ricasoli",
+"kind": "palace",
+"x": -564.0,
+"y": 0.65,
+"z": -2.1,
+"height": 28.4,
+"rank": 2
+},
+{
+"name": "Fondazione Salvatore Romano",
+"kind": "museum",
+"x": -595.0,
+"y": 2.4,
+"z": 424.8,
+"height": 28.3,
+"rank": 2
+},
+{
+"name": "Chiesa dei Santi Simone e Giuda",
+"kind": "church",
+"x": 435.7,
+"y": 2.42,
+"z": 85.3,
+"height": 28.2,
+"rank": 2
+},
+{
+"name": "Casa di Dante",
+"kind": "museum",
+"x": 153.3,
+"y": 4.51,
+"z": -49.9,
+"height": 28.1,
+"rank": 2
+},
+{
+"name": "Palazzo Bartolini Salimbeni",
+"kind": "palace",
+"x": -290.3,
+"y": 2.79,
+"z": 63.5,
+"height": 28.1,
+"rank": 2
+},
+{
+"name": "Palazzo Guadagni",
+"kind": "palace",
+"x": -620.2,
+"y": 1.88,
+"z": 525.4,
+"height": 28.1,
+"rank": 2
+},
+{
+"name": "Piazza del Capitolo",
+"kind": "square",
+"x": 88.9,
+"y": 3.79,
+"z": -195.2,
+"height": 28.1,
+"rank": 2
+},
+{
+"name": "Torre della Castagna",
+"kind": "tower",
+"x": 143.2,
+"y": 4.54,
+"z": -23.3,
+"height": 28.1,
+"rank": 2
+},
+{
+"name": "Palazzo Dardinelli-Fenzi",
+"kind": "palace",
+"x": 162.1,
+"y": 4.18,
+"z": -740.9,
+"height": 28.0,
+"rank": 2
+},
+{
+"name": "Museo Stefano Bardini",
+"kind": "museum",
+"x": 280.2,
+"y": 4.53,
+"z": 627.1,
+"height": 27.9,
+"rank": 2
+},
+{
+"name": "Palazzo Dudley",
+"kind": "palace",
+"x": -338.5,
+"y": 2.26,
+"z": -80.9,
+"height": 27.8,
+"rank": 2
+},
+{
+"name": "Palazzo Ginori-Conti",
+"kind": "palace",
+"x": 73.9,
+"y": 3.83,
+"z": -583.0,
+"height": 27.8,
+"rank": 2
+},
+{
+"name": "Santa Maria Maddalena dei Pazzi",
+"kind": "church",
+"x": 776.3,
+"y": 4.72,
+"z": -407.3,
+"height": 27.7,
+"rank": 2
+},
+{
+"name": "Giardino del Borgo",
+"kind": "garden",
+"x": 932.0,
+"y": 6.8,
+"z": -683.4,
+"height": 27.6,
+"rank": 2
+},
+{
+"name": "Chiesa di Santo Stefano al Ponte",
+"kind": "church",
+"x": -60.2,
+"y": 3.33,
+"z": 230.4,
+"height": 27.5,
+"rank": 2
+},
+{
+"name": "Palazzo Barbolani di Montauto",
+"kind": "palace",
+"x": -8.4,
+"y": 3.19,
+"z": -556.0,
+"height": 27.5,
+"rank": 2
+},
+{
+"name": "Palazzo Capponi-Covoni",
+"kind": "palace",
+"x": 81.5,
+"y": 3.4,
+"z": -498.1,
+"height": 27.5,
+"rank": 2
+},
+{
+"name": "Palazzo Albizi",
+"kind": "palace",
+"x": 413.3,
+"y": 4.89,
+"z": -114.4,
+"height": 27.4,
+"rank": 2
+},
+{
+"name": "Palazzo Taddei",
+"kind": "palace",
+"x": 6.8,
+"y": 3.91,
+"z": -624.0,
+"height": 27.4,
+"rank": 2
+},
+{
+"name": "Chiesa di Santa Maria degli Angiolini",
+"kind": "church",
+"x": 658.9,
+"y": 4.82,
+"z": -553.8,
+"height": 27.3,
+"rank": 2
+},
+{
+"name": "Giardino della Gherardesca",
+"kind": "garden",
+"x": 808.9,
+"y": 5.03,
+"z": -851.9,
+"height": 27.3,
+"rank": 2
+},
+{
+"name": "Palazzo Borghese",
+"kind": "palace",
+"x": 326.0,
+"y": 3.63,
+"z": -12.1,
+"height": 27.3,
+"rank": 2
+},
+{
+"name": "Palazzo Ricci-Altoviti",
+"kind": "palace",
+"x": -173.8,
+"y": 3.61,
+"z": -190.3,
+"height": 27.3,
+"rank": 2
+},
+{
+"name": "Palazzo Antinori",
+"kind": "palace",
+"x": -345.0,
+"y": 2.79,
+"z": -227.1,
+"height": 27.2,
+"rank": 2
+},
+{
+"name": "Palazzo Panciatichi",
+"kind": "palace",
+"x": 71.3,
+"y": 3.35,
+"z": -472.4,
+"height": 27.2,
+"rank": 2
+},
+{
+"name": "Piazza dei Giudici",
+"kind": "square",
+"x": 100.5,
+"y": 2.73,
+"z": 337.2,
+"height": 27.1,
+"rank": 2
+},
+{
+"name": "Chiesa di Santa Maria Maggiore",
+"kind": "church",
+"x": -177.8,
+"y": 2.96,
+"z": -283.4,
+"height": 27.0,
+"rank": 2
+},
+{
+"name": "Palazzo di Bernardetto de' Medici",
+"kind": "palace",
+"x": 140.9,
+"y": 4.14,
+"z": -673.0,
+"height": 27.0,
+"rank": 2
+},
+{
+"name": "Casa Giorgio Vasari",
+"kind": "museum",
+"x": 458.6,
+"y": 2.12,
+"z": 284.9,
+"height": 26.9,
+"rank": 2
+},
+{
+"name": "Chiesa di Santa Felicita",
+"kind": "church",
+"x": -191.5,
+"y": 4.28,
+"z": 434.5,
+"height": 26.9,
+"rank": 2
+},
+{
+"name": "Palazzo Lenzi",
+"kind": "palace",
+"x": -800.2,
+"y": -0.61,
+"z": -175.5,
+"height": 26.9,
+"rank": 2
+},
+{
+"name": "Palazzo Spinelli",
+"kind": "palace",
+"x": 483.5,
+"y": 2.0,
+"z": 287.1,
+"height": 26.9,
+"rank": 2
+},
+{
+"name": "Torre dei Fifanti",
+"kind": "tower",
+"x": -172.8,
+"y": 9.6,
+"z": 455.0,
+"height": 26.9,
+"rank": 2
+},
+{
+"name": "Piazza di Cestello",
+"kind": "square",
+"x": -899.3,
+"y": 0.65,
+"z": 50.5,
+"height": 26.8,
+"rank": 2
+},
+{
+"name": "Chiesa di Santa Lucia sul Prato",
+"kind": "church",
+"x": -937.8,
+"y": -0.3,
+"z": -408.4,
+"height": 26.7,
+"rank": 2
+},
+{
+"name": "Chiesa evangelica metodista",
+"kind": "church",
+"x": 349.3,
+"y": 2.12,
+"z": 275.7,
+"height": 26.7,
+"rank": 2
+},
+{
+"name": "Palazzo Lapi",
+"kind": "palace",
+"x": 718.0,
+"y": 2.56,
+"z": -9.8,
+"height": 26.7,
+"rank": 2
+},
+{
+"name": "Museo Horne",
+"kind": "museum",
+"x": 361.3,
+"y": 2.41,
+"z": 341.8,
+"height": 26.6,
+"rank": 2
+},
+{
+"name": "Palazzo Bardi-Tempi",
+"kind": "palace",
+"x": 348.0,
+"y": 3.52,
+"z": 395.7,
+"height": 26.4,
+"rank": 2
+},
+{
+"name": "Palazzo Fossi",
+"kind": "palace",
+"x": 360.1,
+"y": 2.84,
+"z": 365.1,
+"height": 26.4,
+"rank": 2
+},
+{
+"name": "Palazzo Galletti",
+"kind": "palace",
+"x": 485.0,
+"y": 3.95,
+"z": -213.8,
+"height": 26.2,
+"rank": 2
+},
+{
+"name": "Santa Margherita dei Cerchi",
+"kind": "church",
+"x": 165.7,
+"y": 3.99,
+"z": -70.2,
+"height": 26.2,
+"rank": 2
+},
+{
+"name": "Torre dei Donati",
+"kind": "tower",
+"x": 135.7,
+"y": 4.2,
+"z": -81.4,
+"height": 26.2,
+"rank": 2
+},
+{
+"name": "Palazzo Incontri",
+"kind": "palace",
+"x": 183.1,
+"y": 3.52,
+"z": -386.0,
+"height": 26.1,
+"rank": 2
+},
+{
+"name": "Museo nazionale di antropologia ed etnologia",
+"kind": "museum",
+"x": 233.2,
+"y": 4.11,
+"z": -121.9,
+"height": 26.0,
+"rank": 2
+},
+{
+"name": "Palazzo Ricasoli Scroffa",
+"kind": "palace",
+"x": 453.8,
+"y": 2.21,
+"z": 379.5,
+"height": 26.0,
+"rank": 2
+},
+{
+"name": "Palazzo dei Mozzi",
+"kind": "palace",
+"x": 251.5,
+"y": 5.61,
+"z": 685.1,
+"height": 26.0,
+"rank": 2
+},
+{
+"name": "Casa Guidi",
+"kind": "museum",
+"x": -559.8,
+"y": 3.34,
+"z": 619.4,
+"height": 25.9,
+"rank": 2
+},
+{
+"name": "Chiesa di San Felice in Piazza",
+"kind": "church",
+"x": -592.1,
+"y": 2.93,
+"z": 617.1,
+"height": 25.9,
+"rank": 2
+},
+{
+"name": "Palazzo Farinola",
+"kind": "palace",
+"x": -442.9,
+"y": 1.61,
+"z": -194.2,
+"height": 25.9,
+"rank": 2
+},
+{
+"name": "Piazza di San Felice",
+"kind": "square",
+"x": -558.3,
+"y": 3.37,
+"z": 634.7,
+"height": 25.9,
+"rank": 2
+},
+{
+"name": "Palazzo Martelli",
+"kind": "palace",
+"x": -135.8,
+"y": 2.14,
+"z": -367.4,
+"height": 25.8,
+"rank": 2
+},
+{
+"name": "Chiesa di Sant'Egidio",
+"kind": "church",
+"x": 384.4,
+"y": 5.16,
+"z": -312.7,
+"height": 25.7,
+"rank": 2
+},
+{
+"name": "Collezione Luigi Bellini",
+"kind": "museum",
+"x": -711.0,
+"y": 1.18,
+"z": 125.2,
+"height": 25.7,
+"rank": 2
+},
+{
+"name": "Palazzo Corsini al Parione",
+"kind": "palace",
+"x": -470.8,
+"y": 0.53,
+"z": 30.2,
+"height": 25.7,
+"rank": 2
+},
+{
+"name": "Chiesa di Santa Margherita in Santa Maria de' Ricci",
+"kind": "church",
+"x": 115.0,
+"y": 4.53,
+"z": -109.7,
+"height": 25.6,
+"rank": 2
+},
+{
+"name": "Museo dell'Officina Profumo - Farmaceutica di Santa Maria Novella",
+"kind": "museum",
+"x": -602.0,
+"y": -0.07,
+"z": -367.9,
+"height": 25.6,
+"rank": 2
+},
+{
+"name": "Palazzo Nonfinito",
+"kind": "palace",
+"x": 235.1,
+"y": 4.23,
+"z": -127.8,
+"height": 25.6,
+"rank": 2
+},
+{
+"name": "Palazzo Portigiani",
+"kind": "palace",
+"x": -262.8,
+"y": 2.19,
+"z": -256.5,
+"height": 25.5,
+"rank": 2
+},
+{
+"name": "Museo de' Medici",
+"kind": "museum",
+"x": 387.6,
+"y": 4.19,
+"z": -535.6,
+"height": 25.4,
+"rank": 2
+},
+{
+"name": "Palazzo Malenchini Alberti",
+"kind": "palace",
+"x": 313.9,
+"y": 3.47,
+"z": 384.1,
+"height": 25.4,
+"rank": 2
+},
+{
+"name": "Casa Studio di Piero Bargellini",
+"kind": "museum",
+"x": 638.6,
+"y": 1.94,
+"z": 167.8,
+"height": 25.2,
+"rank": 2
+},
+{
+"name": "Piazza Carlo Goldoni",
+"kind": "square",
+"x": -591.3,
+"y": 0.71,
+"z": -16.2,
+"height": 25.2,
+"rank": 2
+},
+{
+"name": "Piazza dei Peruzzi",
+"kind": "square",
+"x": 356.9,
+"y": 2.08,
+"z": 207.9,
+"height": 25.2,
+"rank": 2
+},
+{
+"name": "Piazza della Passera",
+"kind": "square",
+"x": -364.4,
+"y": 2.36,
+"z": 398.1,
+"height": 25.2,
+"rank": 2
+},
+{
+"name": "Galleria Corsini",
+"kind": "museum",
+"x": -476.2,
+"y": 0.47,
+"z": 8.6,
+"height": 25.1,
+"rank": 2
+},
+{
+"name": "Museo della Moda e del Costume",
+"kind": "museum",
+"x": -481.1,
+"y": 26.73,
+"z": 697.5,
+"height": 25.1,
+"rank": 2
+},
+{
+"name": "Palazzo dell'Antella",
+"kind": "palace",
+"x": 481.6,
+"y": 1.99,
+"z": 211.6,
+"height": 25.1,
+"rank": 2
+},
+{
+"name": "Oratorio di San Sebastiano de' Bini",
+"kind": "church",
+"x": -642.3,
+"y": 3.28,
+"z": 686.0,
+"height": 25.0,
+"rank": 2
+},
+{
+"name": "Palazzo Bardi",
+"kind": "palace",
+"x": 330.6,
+"y": 2.17,
+"z": 347.1,
+"height": 25.0,
+"rank": 2
+},
+{
+"name": "Palazzo Neroni",
+"kind": "palace",
+"x": -12.3,
+"y": 3.23,
+"z": -538.2,
+"height": 25.0,
+"rank": 2
+},
+{
+"name": "Palazzo Ramirez de Montalvo",
+"kind": "palace",
+"x": 297.1,
+"y": 4.81,
+"z": -117.6,
+"height": 25.0,
+"rank": 2
+},
+{
+"name": "Palazzo Naldini",
+"kind": "palace",
+"x": 181.8,
+"y": 3.3,
+"z": -333.9,
+"height": 24.8,
+"rank": 2
+},
+{
+"name": "Sant'Ambrogio",
+"kind": "church",
+"x": 933.8,
+"y": 2.83,
+"z": -118.2,
+"height": 24.8,
+"rank": 2
+},
+{
+"name": "Santi Crispino e Crespiniano",
+"kind": "church",
+"x": 972.9,
+"y": 3.09,
+"z": -116.5,
+"height": 24.8,
+"rank": 2
+},
+{
+"name": "Chiesa di San Remigio",
+"kind": "church",
+"x": 274.4,
+"y": 1.92,
+"z": 249.8,
+"height": 24.7,
+"rank": 2
+},
+{
+"name": "Museo degli Innocenti",
+"kind": "museum",
+"x": 433.0,
+"y": 4.56,
+"z": -612.7,
+"height": 24.7,
+"rank": 2
+},
+{
+"name": "Museo di San Marco",
+"kind": "museum",
+"x": 323.5,
+"y": 5.1,
+"z": -875.0,
+"height": 24.7,
+"rank": 2
+},
+{
+"name": "Giardino Corsi Annalena",
+"kind": "garden",
+"x": -851.0,
+"y": 5.04,
+"z": 808.7,
+"height": 24.6,
+"rank": 2
+},
+{
+"name": "Palazzo Ximenes da Sangallo",
+"kind": "palace",
+"x": 850.8,
+"y": 4.67,
+"z": -603.1,
+"height": 24.6,
+"rank": 2
+},
+{
+"name": "Piazza di San Benedetto",
+"kind": "square",
+"x": 159.4,
+"y": 4.52,
+"z": -181.3,
+"height": 24.6,
+"rank": 2
+},
+{
+"name": "Chiesa di Santa Maria in Campo",
+"kind": "church",
+"x": 240.7,
+"y": 4.44,
+"z": -173.4,
+"height": 24.5,
+"rank": 2
+},
+{
+"name": "Oratorio di San Niccolò del Ceppo",
+"kind": "church",
+"x": 529.1,
+"y": 2.66,
+"z": -8.6,
+"height": 24.5,
+"rank": 2
+},
+{
+"name": "Orti Oricellari",
+"kind": "garden",
+"x": -926.0,
+"y": -1.05,
+"z": -555.8,
+"height": 24.5,
+"rank": 2
+},
+{
+"name": "Palazzo Sacrati Guadagni Strozzi",
+"kind": "palace",
+"x": 233.9,
+"y": 3.71,
+"z": -242.3,
+"height": 24.4,
+"rank": 2
+},
+{
+"name": "Oratorio della Compagnia di San Michele della Pace",
+"kind": "church",
+"x": 886.3,
+"y": 2.82,
+"z": -135.0,
+"height": 24.3,
+"rank": 2
+},
+{
+"name": "Oratorio di San Tommaso d'Aquino",
+"kind": "church",
+"x": 470.5,
+"y": 4.48,
+"z": -271.9,
+"height": 24.3,
+"rank": 2
+},
+{
+"name": "Piazza Sant'Ambrogio",
+"kind": "square",
+"x": 900.8,
+"y": 2.52,
+"z": -119.6,
+"height": 24.3,
+"rank": 2
+},
+{
+"name": "Palazzo Bartolommei",
+"kind": "palace",
+"x": 161.0,
+"y": 4.15,
+"z": -620.2,
+"height": 24.2,
+"rank": 2
+},
+{
+"name": "San Michele Visdomini",
+"kind": "church",
+"x": 225.5,
+"y": 3.71,
+"z": -360.0,
+"height": 24.2,
+"rank": 2
+},
+{
+"name": "Palazzo Bastogi",
+"kind": "palace",
+"x": 133.9,
+"y": 3.98,
+"z": -597.1,
+"height": 24.1,
+"rank": 2
+},
+{
+"name": "Piazza Gaetano Salvemini",
+"kind": "square",
+"x": 574.0,
+"y": 2.86,
+"z": -112.9,
+"height": 24.1,
+"rank": 2
+},
+{
+"name": "Piazza di Santo Spirito",
+"kind": "square",
+"x": -594.1,
+"y": 2.16,
+"z": 456.7,
+"height": 24.0,
+"rank": 2
+},
+{
+"name": "Palazzo della Gherardesca",
+"kind": "palace",
+"x": 891.5,
+"y": 1.67,
+"z": -762.2,
+"height": 23.9,
+"rank": 2
+},
+{
+"name": "Giardino Giuliani",
+"kind": "garden",
+"x": 70.4,
+"y": 27.45,
+"z": 576.3,
+"height": 23.8,
+"rank": 2
+},
+{
+"name": "Piazza Piattellina",
+"kind": "square",
+"x": -968.3,
+"y": -0.31,
+"z": 266.9,
+"height": 23.8,
+"rank": 2
+},
+{
+"name": "Giardino dell'Ardiglione",
+"kind": "garden",
+"x": -869.6,
+"y": 1.69,
+"z": 421.8,
+"height": 23.7,
+"rank": 2
+},
+{
+"name": "Palazzo Roffia",
+"kind": "palace",
+"x": 568.6,
+"y": 3.72,
+"z": -231.1,
+"height": 23.6,
+"rank": 2
+},
+{
+"name": "Palazzo Arcivescovile",
+"kind": "palace",
+"x": -70.8,
+"y": 3.59,
+"z": -269.8,
+"height": 23.5,
+"rank": 2
+},
+{
+"name": "Piazza delle Pallottole",
+"kind": "square",
+"x": 178.7,
+"y": 4.21,
+"z": -202.3,
+"height": 23.5,
+"rank": 2
+},
+{
+"name": "Palazzo Borghini",
+"kind": "palace",
+"x": 515.7,
+"y": 2.12,
+"z": 243.1,
+"height": 23.4,
+"rank": 2
+},
+{
+"name": "Cenacolo di Ognissanti",
+"kind": "museum",
+"x": -762.2,
+"y": -1.25,
+"z": -187.2,
+"height": 23.3,
+"rank": 2
+},
+{
+"name": "Chiesa dei Santi Girolamo e Francesco alla Costa",
+"kind": "church",
+"x": -69.9,
+"y": 27.2,
+"z": 527.9,
+"height": 23.3,
+"rank": 2
+},
+{
+"name": "Chiesa di San Basilio degli Armeni",
+"kind": "church",
+"x": 81.8,
+"y": 3.57,
+"z": -730.5,
+"height": 23.3,
+"rank": 2
+},
+{
+"name": "Museo dell'Opera del Duomo",
+"kind": "museum",
+"x": 225.7,
+"y": 3.99,
+"z": -301.6,
+"height": 23.3,
+"rank": 2
+},
+{
+"name": "Orto di Giove",
+"kind": "garden",
+"x": -182.2,
+"y": 16.3,
+"z": 553.6,
+"height": 23.3,
+"rank": 2
+},
+{
+"name": "Piazza Adua",
+"kind": "square",
+"x": -494.4,
+"y": 1.68,
+"z": -779.8,
+"height": 23.3,
+"rank": 2
+},
+{
+"name": "Statua equestre di Ferdinando I",
+"kind": "monument",
+"x": 416.8,
+"y": 4.65,
+"z": -644.1,
+"height": 23.3,
+"rank": 2
+},
+{
+"name": "Museo Casa Rodolfo Siviero",
+"kind": "museum",
+"x": 718.7,
+"y": 4.01,
+"z": 635.3,
+"height": 23.2,
+"rank": 2
+},
+{
+"name": "Museo di Storia Naturale dell'Università di Firenze - Sezione Geologia e Paleontologia",
+"kind": "museum",
+"x": 373.1,
+"y": 5.42,
+"z": -864.4,
+"height": 23.2,
+"rank": 2
+},
+{
+"name": "Giardino Bardini",
+"kind": "garden",
+"x": 176.6,
+"y": 45.19,
+"z": 745.3,
+"height": 23.1,
+"rank": 2
+},
+{
+"name": "Casa Buonarroti",
+"kind": "museum",
+"x": 688.2,
+"y": 2.04,
+"z": 67.0,
+"height": 23.0,
+"rank": 2
+},
+{
+"name": "Chiesa di San Pier Gattolino",
+"kind": "church",
+"x": -866.8,
+"y": 3.38,
+"z": 854.8,
+"height": 23.0,
+"rank": 2
+},
+{
+"name": "Torre dei Pierozzi",
+"kind": "tower",
+"x": 120.2,
+"y": 4.61,
+"z": -189.1,
+"height": 23.0,
+"rank": 2
+},
+{
+"name": "Giardino di Madama",
+"kind": "garden",
+"x": -183.4,
+"y": 20.71,
+"z": 605.9,
+"height": 22.8,
+"rank": 2
+},
+{
+"name": "Museo dell' Opera di Santa Croce",
+"kind": "museum",
+"x": 562.5,
+"y": 2.07,
+"z": 272.0,
+"height": 22.8,
+"rank": 2
+},
+{
+"name": "Museo Marino Marini (Chiesa di San Pancrazio)",
+"kind": "museum",
+"x": -419.3,
+"y": 1.78,
+"z": -122.0,
+"height": 22.6,
+"rank": 2
+},
+{
+"name": "Piazza Mentana",
+"kind": "square",
+"x": 224.7,
+"y": 2.5,
+"z": 358.0,
+"height": 22.6,
+"rank": 2
+},
+{
+"name": "Villa Bardini",
+"kind": "museum",
+"x": 105.0,
+"y": 54.17,
+"z": 710.4,
+"height": 22.6,
+"rank": 2
+},
+{
+"name": "Chiesa di Santa Lucia dei Magnoli",
+"kind": "church",
+"x": 153.7,
+"y": 6.96,
+"z": 565.8,
+"height": 22.3,
+"rank": 2
+},
+{
+"name": "Chiesa evangelica luterana",
+"kind": "church",
+"x": 174.0,
+"y": 7.35,
+"z": 562.1,
+"height": 22.3,
+"rank": 2
+},
+{
+"name": "Museo Archeologico Nazionale di Firenze",
+"kind": "museum",
+"x": 479.5,
+"y": 4.55,
+"z": -669.6,
+"height": 22.2,
+"rank": 2
+},
+{
+"name": "Galleria dell'Accademia",
+"kind": "museum",
+"x": 273.1,
+"y": 4.94,
+"z": -700.6,
+"height": 22.1,
+"rank": 2
+},
+{
+"name": "Museo Storico della Cartografia Italiana",
+"kind": "museum",
+"x": 397.7,
+"y": 5.17,
+"z": -741.6,
+"height": 21.9,
+"rank": 2
+},
+{
+"name": "Chiesa di San Barnaba",
+"kind": "church",
+"x": -117.7,
+"y": 2.5,
+"z": -795.7,
+"height": 21.8,
+"rank": 2
+},
+{
+"name": "Museo di Storia Naturale dell'Università di Firenze - Sezione Botanica F.Parlatore",
+"kind": "museum",
+"x": 366.5,
+"y": 5.04,
+"z": -842.4,
+"height": 21.8,
+"rank": 2
+},
+{
+"name": "Chiesa di San Giuliano (Firenze)",
+"kind": "church",
+"x": -369.1,
+"y": 1.65,
+"z": -855.5,
+"height": 21.4,
+"rank": 2
+},
+{
+"name": "Museo Annigoni",
+"kind": "museum",
+"x": 108.6,
+"y": 58.99,
+"z": 738.5,
+"height": 21.3,
+"rank": 2
+},
+{
+"name": "Fondazione Scienza e tecnica",
+"kind": "museum",
+"x": 661.5,
+"y": 4.06,
+"z": -736.3,
+"height": 21.2,
+"rank": 2
+},
+{
+"name": "Museo di Storia Naturale dell'Università di Firenze - Sezione Mineralogia e Litologia",
+"kind": "museum",
+"x": 378.2,
+"y": 5.5,
+"z": -827.4,
+"height": 21.0,
+"rank": 2
+},
+{
+"name": "Palazzo Guidi Raggio",
+"kind": "palace",
+"x": 504.7,
+"y": 4.5,
+"z": -487.4,
+"height": 20.8,
+"rank": 2
+},
+{
+"name": "Volta degli Innocenti",
+"kind": "museum",
+"x": 482.0,
+"y": 4.61,
+"z": -656.7,
+"height": 20.7,
+"rank": 2
+},
+{
+"name": "Museo fiorentino di preistoria \"Paolo Graziosi\"",
+"kind": "museum",
+"x": 400.1,
+"y": 4.57,
+"z": -226.8,
+"height": 20.5,
+"rank": 2
+},
+{
+"name": "Giardino delle Rose",
+"kind": "garden",
+"x": 669.2,
+"y": 36.75,
+"z": 846.5,
+"height": 20.0,
+"rank": 2
+},
+{
+"name": "Chiesa dell'Adorazione Perpetua",
+"kind": "church",
+"x": -996.2,
+"y": -0.43,
+"z": -582.9,
+"height": 19.9,
+"rank": 2
+},
+{
+"name": "Chiesa di San Jacopo di Ripoli",
+"kind": "church",
+"x": -904.0,
+"y": -0.58,
+"z": -677.8,
+"height": 19.6,
+"rank": 2
+},
+{
+"name": "Cenacolo del Fuligno",
+"kind": "museum",
+"x": -322.4,
+"y": 1.5,
+"z": -725.1,
+"height": 19.2,
+"rank": 2
+},
+{
+"name": "Piazza dei Ciompi",
+"kind": "square",
+"x": 780.0,
+"y": 3.27,
+"z": -73.0,
+"height": 19.2,
+"rank": 2
+},
+{
+"name": "Chiesa di Santa Maria Vergine della Croce al Tempio",
+"kind": "church",
+"x": 794.5,
+"y": 2.05,
+"z": 265.1,
+"height": 19.0,
+"rank": 2
+},
+{
+"name": "Chiesa di Santa Monica",
+"kind": "church",
+"x": -782.6,
+"y": 0.23,
+"z": 311.7,
+"height": 19.0,
+"rank": 2
+},
+{
+"name": "Palazzo della Borsa",
+"kind": "palace",
+"x": 189.4,
+"y": 2.31,
+"z": 350.6,
+"height": 19.0,
+"rank": 2
+},
+{
+"name": "Chiesa di Santa Elisabetta delle Convertite",
+"kind": "church",
+"x": -860.0,
+"y": 1.44,
+"z": 600.7,
+"height": 18.9,
+"rank": 2
+},
+{
+"name": "Chiesa della Beata Elisabetta Vendramini",
+"kind": "church",
+"x": -811.9,
+"y": -0.29,
+"z": -618.8,
+"height": 18.8,
+"rank": 2
+},
+{
+"name": "Piazza dell'Unità Italiana",
+"kind": "square",
+"x": -390.0,
+"y": 1.42,
+"z": -457.9,
+"height": 18.4,
+"rank": 2
+},
+{
+"name": "Piazza Nicola Demidoff",
+"kind": "garden",
+"x": 418.3,
+"y": 4.87,
+"z": 601.8,
+"height": 18.3,
+"rank": 2
+},
+{
+"name": "Giardino Wanda Lattes e Alberto Nirenstein",
+"kind": "garden",
+"x": 750.0,
+"y": 3.07,
+"z": 160.7,
+"height": 17.9,
+"rank": 2
+},
+{
+"name": "Piazza del Carmine",
+"kind": "square",
+"x": -876.3,
+"y": -0.04,
+"z": 242.2,
+"height": 15.1,
+"rank": 2
+},
+{
+"name": "Piazza Lorenzo Ghiberti",
+"kind": "square",
+"x": 947.1,
+"y": 2.89,
+"z": -9.6,
+"height": 14.3,
+"rank": 2
+},
+{
+"name": "Ponte Amerigo Vespucci",
+"kind": "bridge",
+"x": -984.5,
+"y": -8.19,
+"z": -113.0,
+"height": 13.2,
+"rank": 2
+},
+{
+"name": "Ponte alle Grazie",
+"kind": "bridge",
+"x": 302.9,
+"y": -2.82,
+"z": 490.7,
+"height": 12.8,
+"rank": 2
+},
+{
+"name": "Ponte alla Carraia",
+"kind": "bridge",
+"x": -627.0,
+"y": -3.41,
+"z": 65.5,
+"height": 12.5,
+"rank": 2
+},
+{
+"name": "Ponte Santa Trinita",
+"kind": "bridge",
+"x": -381.9,
+"y": -3.41,
+"z": 194.0,
+"height": 10.1,
+"rank": 2
+},
+{
+"name": "Generale Manfredo Fanti",
+"kind": "monument",
+"x": 270.2,
+"y": 5.82,
+"z": -803.4,
+"height": 10.0,
+"rank": 2
+},
+{
+"name": "Piazza San Marco",
+"kind": "square",
+"x": 271.4,
+"y": 5.44,
+"z": -807.2,
+"height": 10.0,
+"rank": 2
+},
+{
+"name": "Piazzale Michelangiolo",
+"kind": "square",
+"x": 819.2,
+"y": 59.67,
+"z": 849.1,
+"height": 8.3,
+"rank": 2
+},
+{
+"name": "Obelisco",
+"kind": "monument",
+"x": -315.0,
+"y": 28.23,
+"z": 742.5,
+"height": 7.9,
+"rank": 2
+},
+{
+"name": "Piazza Vasco Pratolini",
+"kind": "square",
+"x": -838.4,
+"y": -7.77,
+"z": 20.5,
+"height": 5.9,
+"rank": 2
+},
+{
+"name": "Piazza dei Pitti",
+"kind": "square",
+"x": -414.8,
+"y": 9.55,
+"z": 584.7,
+"height": 2.6,
+"rank": 2
+},
+{
+"name": "Piazza Santa Maria Novella",
+"kind": "square",
+"x": -458.6,
+"y": 1.03,
+"z": -307.8,
+"height": 1.4,
+"rank": 2
+},
+{
+"name": "Cupola del Brunelleschi",
+"kind": "other",
+"x": 139.5,
+"y": 3.46,
+"z": -274.7,
+"height": 114.0,
+"rank": 3
+},
+{
+"name": "Andrea Orcagna",
+"kind": "monument",
+"x": 68.3,
+"y": 4.05,
+"z": 180.3,
+"height": 93.9,
+"rank": 3
+},
+{
+"name": "Cortile di Michelozzo",
+"kind": "other",
+"x": 74.3,
+"y": 5.89,
+"z": 160.9,
+"height": 93.9,
+"rank": 3
+},
+{
+"name": "David",
+"kind": "monument",
+"x": 66.5,
+"y": 5.72,
+"z": 153.4,
+"height": 93.9,
+"rank": 3
+},
+{
+"name": "Ercole e Caco",
+"kind": "monument",
+"x": 64.8,
+"y": 5.0,
+"z": 163.8,
+"height": 93.9,
+"rank": 3
+},
+{
+"name": "Giuditta e Oloferne",
+"kind": "monument",
+"x": 69.6,
+"y": 5.74,
+"z": 134.7,
+"height": 93.9,
+"rank": 3
+},
+{
+"name": "L'importuno di Michelangelo",
+"kind": "monument",
+"x": 67.9,
+"y": 4.68,
+"z": 166.4,
+"height": 93.9,
+"rank": 3
+},
+{
+"name": "Marzocco",
+"kind": "monument",
+"x": 70.0,
+"y": 5.7,
+"z": 132.1,
+"height": 93.9,
+"rank": 3
+},
+{
+"name": "Neottolemo rapisce Polissena dalle braccia di Ecuba",
+"kind": "monument",
+"x": 52.9,
+"y": 4.78,
+"z": 168.8,
+"height": 93.9,
+"rank": 3
+},
+{
+"name": "Perseo",
+"kind": "monument",
+"x": 52.4,
+"y": 4.8,
+"z": 163.2,
+"height": 93.9,
+"rank": 3
+},
+{
+"name": "Torre di Arnolfo",
+"kind": "tower",
+"x": 74.2,
+"y": 5.99,
+"z": 152.2,
+"height": 93.9,
+"rank": 3
+},
+{
+"name": "Porta della Mandorla",
+"kind": "other",
+"x": 107.5,
+"y": 3.77,
+"z": -297.6,
+"height": 89.0,
+"rank": 3
+},
+{
+"name": "Chiesa della Misericordia",
+"kind": "church",
+"x": 43.0,
+"y": 3.63,
+"z": -210.6,
+"height": 87.6,
+"rank": 3
+},
+{
+"name": "Museo del Bigallo",
+"kind": "museum",
+"x": 2.3,
+"y": 3.14,
+"z": -235.9,
+"height": 86.5,
+"rank": 3
+},
+{
+"name": "Sabina",
+"kind": "monument",
+"x": 51.7,
+"y": 4.62,
+"z": 173.5,
+"height": 86.3,
+"rank": 3
+},
+{
+"name": "Loggia del Bigallo",
+"kind": "other",
+"x": 1.7,
+"y": 3.2,
+"z": -234.7,
+"height": 86.0,
+"rank": 3
+},
+{
+"name": "Fontana del Nettuno",
+"kind": "other",
+"x": 72.4,
+"y": 5.54,
+"z": 120.0,
+"height": 85.0,
+"rank": 3
+},
+{
+"name": "Torre Volognana",
+"kind": "tower",
+"x": 226.9,
+"y": 3.16,
+"z": 8.1,
+"height": 55.4,
+"rank": 3
+},
+{
+"name": "Sinagoga di Firenze",
+"kind": "church",
+"x": 898.1,
+"y": 3.8,
+"z": -250.1,
+"height": 52.6,
+"rank": 3
+},
+{
+"name": "Piazza del Grano",
+"kind": "square",
+"x": 132.3,
+"y": 1.83,
+"z": 228.8,
+"height": 48.8,
+"rank": 3
+},
+{
+"name": "Ex-Cinema Capitol",
+"kind": "other",
+"x": 141.1,
+"y": 1.86,
+"z": 253.3,
+"height": 47.8,
+"rank": 3
+},
+{
+"name": "Loggia del Grano",
+"kind": "other",
+"x": 152.6,
+"y": 1.99,
+"z": 234.6,
+"height": 47.8,
+"rank": 3
+},
+{
+"name": "Via di San Niccolò",
+"kind": "square",
+"x": 495.9,
+"y": 2.42,
+"z": 680.9,
+"height": 45.6,
+"rank": 3
+},
+{
+"name": "A Galileo Galilei",
+"kind": "monument",
+"x": 806.6,
+"y": 4.85,
+"z": 640.6,
+"height": 44.8,
+"rank": 3
+},
+{
+"name": "Lediesis - Frida Kalo",
+"kind": "monument",
+"x": 102.5,
+"y": 2.97,
+"z": 192.4,
+"height": 44.0,
+"rank": 3
+},
+{
+"name": "San Giorgio di Donatello",
+"kind": "monument",
+"x": -22.5,
+"y": 5.02,
+"z": -15.9,
+"height": 43.3,
+"rank": 3
+},
+{
+"name": "Società Dantesca Italiana",
+"kind": "church",
+"x": -42.5,
+"y": 4.71,
+"z": -8.3,
+"height": 43.3,
+"rank": 3
+},
+{
+"name": "Tabernacolo di Santa Maria della Tromba",
+"kind": "other",
+"x": -35.9,
+"y": 4.77,
+"z": -16.4,
+"height": 43.3,
+"rank": 3
+},
+{
+"name": "Palla del Verrocchio",
+"kind": "monument",
+"x": 185.9,
+"y": 3.8,
+"z": -237.7,
+"height": 43.0,
+"rank": 3
+},
+{
+"name": "Terrazza Riccardo Marasco",
+"kind": "garden",
+"x": 838.0,
+"y": 4.91,
+"z": 604.6,
+"height": 42.8,
+"rank": 3
+},
+{
+"name": "Girolamo Savonarola",
+"kind": "monument",
+"x": 53.7,
+"y": 5.07,
+"z": 115.7,
+"height": 42.5,
+"rank": 3
+},
+{
+"name": "Statua equestre di Cosimo",
+"kind": "monument",
+"x": 76.5,
+"y": 5.18,
+"z": 94.5,
+"height": 42.2,
+"rank": 3
+},
+{
+"name": "Giardino delle Camelie",
+"kind": "garden",
+"x": -398.0,
+"y": 17.75,
+"z": 698.4,
+"height": 40.1,
+"rank": 3
+},
+{
+"name": "Museo delle Icone Russe",
+"kind": "museum",
+"x": -397.7,
+"y": 13.13,
+"z": 656.2,
+"height": 40.1,
+"rank": 3
+},
+{
+"name": "Colonna di San Zanobi",
+"kind": "monument",
+"x": -22.4,
+"y": 2.71,
+"z": -296.2,
+"height": 39.8,
+"rank": 3
+},
+{
+"name": "Chiesa di San Filippo Neri",
+"kind": "church",
+"x": 241.6,
+"y": 2.94,
+"z": 97.5,
+"height": 37.9,
+"rank": 3
+},
+{
+"name": "Sfera Di Luce",
+"kind": "monument",
+"x": 594.8,
+"y": 1.83,
+"z": 256.4,
+"height": 37.9,
+"rank": 3
+},
+{
+"name": "Cappella di San Luca",
+"kind": "church",
+"x": 473.2,
+"y": 4.38,
+"z": -747.8,
+"height": 37.3,
+"rank": 3
+},
+{
+"name": "Albero della Pace",
+"kind": "monument",
+"x": -6.6,
+"y": 3.16,
+"z": 233.1,
+"height": 37.1,
+"rank": 3
+},
+{
+"name": "Strage di via dei Georgofili",
+"kind": "monument",
+"x": -18.0,
+"y": 2.16,
+"z": 276.0,
+"height": 36.7,
+"rank": 3
+},
+{
+"name": "Via di San Giuseppe",
+"kind": "square",
+"x": 826.6,
+"y": 2.46,
+"z": 284.8,
+"height": 36.6,
+"rank": 3
+},
+{
+"name": "Piazzetta Angiolieri",
+"kind": "square",
+"x": -287.0,
+"y": 1.67,
+"z": 335.8,
+"height": 36.4,
+"rank": 3
+},
+{
+"name": "Piazza dei Cerchi",
+"kind": "square",
+"x": 106.6,
+"y": 5.16,
+"z": 22.1,
+"height": 35.3,
+"rank": 3
+},
+{
+"name": "Tabernacolo della Quarquonia",
+"kind": "other",
+"x": 82.1,
+"y": 5.0,
+"z": 12.3,
+"height": 35.3,
+"rank": 3
+},
+{
+"name": "Ex Tribunale della Mercanzia",
+"kind": "other",
+"x": 136.1,
+"y": 4.73,
+"z": 102.7,
+"height": 35.2,
+"rank": 3
+},
+{
+"name": "Casa-galleria Vichi",
+"kind": "other",
+"x": -722.3,
+"y": -0.86,
+"z": -150.3,
+"height": 35.0,
+"rank": 3
+},
+{
+"name": "Cccs - Centro di Cultura Contemporanea Strozzina",
+"kind": "museum",
+"x": -260.9,
+"y": 3.44,
+"z": -47.5,
+"height": 34.5,
+"rank": 3
+},
+{
+"name": "Torre dei Monaldi",
+"kind": "tower",
+"x": -241.0,
+"y": 2.61,
+"z": 61.2,
+"height": 34.5,
+"rank": 3
+},
+{
+"name": "Piazza de' Cimatori",
+"kind": "square",
+"x": 87.8,
+"y": 4.62,
+"z": -27.6,
+"height": 33.9,
+"rank": 3
+},
+{
+"name": "ExitEnter - Caos cittadino",
+"kind": "monument",
+"x": -136.8,
+"y": 2.75,
+"z": 178.2,
+"height": 33.7,
+"rank": 3
+},
+{
+"name": "Lediesis - Black Mamba",
+"kind": "monument",
+"x": -134.8,
+"y": 3.06,
+"z": 172.8,
+"height": 33.7,
+"rank": 3
+},
+{
+"name": "Torre degli Acciaioli",
+"kind": "tower",
+"x": -160.9,
+"y": 2.55,
+"z": 168.0,
+"height": 33.7,
+"rank": 3
+},
+{
+"name": "Piazza di Santa Cecilia",
+"kind": "square",
+"x": -18.8,
+"y": 4.59,
+"z": 109.4,
+"height": 33.6,
+"rank": 3
+},
+{
+"name": "Osservatorio Ximeniano",
+"kind": "other",
+"x": -14.5,
+"y": 3.65,
+"z": -412.8,
+"height": 33.4,
+"rank": 3
+},
+{
+"name": "Canto di Croce Rossa",
+"kind": "square",
+"x": 81.6,
+"y": 4.09,
+"z": -88.4,
+"height": 33.3,
+"rank": 3
+},
+{
+"name": "Piazza Santa Elisabetta",
+"kind": "square",
+"x": 65.9,
+"y": 4.63,
+"z": -118.7,
+"height": 33.3,
+"rank": 3
+},
+{
+"name": "Caffè Concerto Paszkowski",
+"kind": "other",
+"x": -118.6,
+"y": 3.72,
+"z": -137.6,
+"height": 33.2,
+"rank": 3
+},
+{
+"name": "Mercato di San Lorenzo",
+"kind": "other",
+"x": -173.6,
+"y": 1.28,
+"z": -653.1,
+"height": 33.0,
+"rank": 3
+},
+{
+"name": "Cappella dei Magi",
+"kind": "church",
+"x": 45.3,
+"y": 3.44,
+"z": -494.4,
+"height": 32.7,
+"rank": 3
+},
+{
+"name": "Colonna della Giustizia",
+"kind": "monument",
+"x": -308.9,
+"y": 1.77,
+"z": 70.7,
+"height": 32.0,
+"rank": 3
+},
+{
+"name": "Casa Ghiberti",
+"kind": "other",
+"x": 156.7,
+"y": 3.6,
+"z": -342.4,
+"height": 31.7,
+"rank": 3
+},
+{
+"name": "Mercato di cuoio",
+"kind": "monument",
+"x": -344.8,
+"y": 0.67,
+"z": -648.8,
+"height": 31.6,
+"rank": 3
+},
+{
+"name": "Ercole che lotta con il leone",
+"kind": "monument",
+"x": -784.7,
+"y": 0.06,
+"z": -136.8,
+"height": 31.5,
+"rank": 3
+},
+{
+"name": "Ex ospedale di San Paolo",
+"kind": "other",
+"x": -518.1,
+"y": 1.52,
+"z": -234.6,
+"height": 31.5,
+"rank": 3
+},
+{
+"name": "Museo Hzero",
+"kind": "museum",
+"x": -495.0,
+"y": 0.95,
+"z": -189.8,
+"height": 31.5,
+"rank": 3
+},
+{
+"name": "Museo Novecento",
+"kind": "museum",
+"x": -512.7,
+"y": 1.6,
+"z": -228.9,
+"height": 31.5,
+"rank": 3
+},
+{
+"name": "Museo della Sanità - Ex-Ospedale di San Giovanni di Dio",
+"kind": "museum",
+"x": -685.6,
+"y": -0.91,
+"z": -113.8,
+"height": 31.5,
+"rank": 3
+},
+{
+"name": "Piazza degli Ottaviani",
+"kind": "square",
+"x": -478.6,
+"y": 1.05,
+"z": -192.0,
+"height": 31.5,
+"rank": 3
+},
+{
+"name": "Sede della Direzione provinciale delle Poste e Telegrafi",
+"kind": "other",
+"x": 621.9,
+"y": 2.57,
+"z": -71.6,
+"height": 31.2,
+"rank": 3
+},
+{
+"name": "Estate",
+"kind": "monument",
+"x": -365.5,
+"y": 0.27,
+"z": 145.8,
+"height": 31.1,
+"rank": 3
+},
+{
+"name": "Primavera",
+"kind": "monument",
+"x": -355.8,
+"y": 0.9,
+"z": 150.5,
+"height": 31.1,
+"rank": 3
+},
+{
+"name": "Colonna di Santa Felicita",
+"kind": "monument",
+"x": -217.4,
+"y": 3.3,
+"z": 401.5,
+"height": 31.0,
+"rank": 3
+},
+{
+"name": "Piazza di Santa Felicita",
+"kind": "square",
+"x": -211.0,
+"y": 3.42,
+"z": 407.0,
+"height": 31.0,
+"rank": 3
+},
+{
+"name": "Bizzarri Spezie",
+"kind": "other",
+"x": 111.1,
+"y": 5.28,
+"z": 44.2,
+"height": 30.9,
+"rank": 3
+},
+{
+"name": "Fondazione Zeffirelli Onlus",
+"kind": "museum",
+"x": 219.0,
+"y": 3.93,
+"z": 110.3,
+"height": 30.8,
+"rank": 3
+},
+{
+"name": "Piazza del Giglio",
+"kind": "square",
+"x": 32.6,
+"y": 4.88,
+"z": -128.6,
+"height": 30.8,
+"rank": 3
+},
+{
+"name": "Colonna dell’Abbondanza",
+"kind": "monument",
+"x": -59.0,
+"y": 4.18,
+"z": -97.1,
+"height": 30.7,
+"rank": 3
+},
+{
+"name": "Museo delle illusioni",
+"kind": "museum",
+"x": 268.3,
+"y": 4.75,
+"z": -88.6,
+"height": 30.6,
+"rank": 3
+},
+{
+"name": "ABRAMO GENAZZANI",
+"kind": "monument",
+"x": 224.7,
+"y": 3.25,
+"z": -42.4,
+"height": 30.4,
+"rank": 3
+},
+{
+"name": "DIODATO GASTONE SADUN",
+"kind": "monument",
+"x": 50.0,
+"y": 4.07,
+"z": -170.2,
+"height": 30.4,
+"rank": 3
+},
+{
+"name": "ELENA GENAZZANI",
+"kind": "monument",
+"x": 224.6,
+"y": 3.24,
+"z": -42.1,
+"height": 30.4,
+"rank": 3
+},
+{
+"name": "MARIO MELLI GENAZZANI",
+"kind": "monument",
+"x": 224.6,
+"y": 3.23,
+"z": -42.0,
+"height": 30.4,
+"rank": 3
+},
+{
+"name": "Piazzetta Guccio Gucci",
+"kind": "square",
+"x": -59.1,
+"y": 3.82,
+"z": 401.8,
+"height": 30.4,
+"rank": 3
+},
+{
+"name": "Thusnelda",
+"kind": "monument",
+"x": 37.7,
+"y": 4.47,
+"z": 168.8,
+"height": 30.4,
+"rank": 3
+},
+{
+"name": "Fontana del Porcellino",
+"kind": "monument",
+"x": -71.1,
+"y": 3.41,
+"z": 91.8,
+"height": 30.3,
+"rank": 3
+},
+{
+"name": "Giardino del palazzo Vivarelli Colonna",
+"kind": "garden",
+"x": 918.7,
+"y": 3.07,
+"z": 93.2,
+"height": 30.3,
+"rank": 3
+},
+{
+"name": "Piazza dei Baroncelli",
+"kind": "square",
+"x": 2.8,
+"y": 4.14,
+"z": 165.1,
+"height": 30.3,
+"rank": 3
+},
+{
+"name": "Piazza del Pesce",
+"kind": "square",
+"x": -99.9,
+"y": 2.1,
+"z": 256.6,
+"height": 30.1,
+"rank": 3
+},
+{
+"name": "St Mark's",
+"kind": "church",
+"x": -463.2,
+"y": 1.66,
+"z": 366.7,
+"height": 30.1,
+"rank": 3
+},
+{
+"name": "Palazzi Gianfigliazzi",
+"kind": "other",
+"x": -411.1,
+"y": 0.72,
+"z": 84.4,
+"height": 30.0,
+"rank": 3
+},
+{
+"name": "Ex convento di Santa Caterina",
+"kind": "other",
+"x": 175.2,
+"y": 4.53,
+"z": -817.9,
+"height": 29.7,
+"rank": 3
+},
+{
+"name": "Soldati in battaglia",
+"kind": "monument",
+"x": -16.0,
+"y": 4.27,
+"z": 54.0,
+"height": 29.7,
+"rank": 3
+},
+{
+"name": "Piazza San Stefano",
+"kind": "square",
+"x": -87.2,
+"y": 2.97,
+"z": 223.0,
+"height": 29.6,
+"rank": 3
+},
+{
+"name": "Piazzetta dei Del Bene",
+"kind": "square",
+"x": -191.6,
+"y": 1.73,
+"z": 189.8,
+"height": 29.4,
+"rank": 3
+},
+{
+"name": "Inverno",
+"kind": "monument",
+"x": -397.3,
+"y": -0.3,
+"z": 241.0,
+"height": 29.3,
+"rank": 3
+},
+{
+"name": "Mercato del Porcellino",
+"kind": "other",
+"x": -69.9,
+"y": 3.8,
+"z": 75.1,
+"height": 29.3,
+"rank": 3
+},
+{
+"name": "Piazza dei Saltarelli",
+"kind": "square",
+"x": -50.6,
+"y": 3.26,
+"z": 167.2,
+"height": 29.3,
+"rank": 3
+},
+{
+"name": "Pietra dello scandalo",
+"kind": "monument",
+"x": -71.1,
+"y": 3.86,
+"z": 74.5,
+"height": 29.3,
+"rank": 3
+},
+{
+"name": "Le Giubbe Rosse",
+"kind": "other",
+"x": -98.2,
+"y": 4.08,
+"z": -42.3,
+"height": 29.1,
+"rank": 3
+},
+{
+"name": "Chiasso Cozza",
+"kind": "square",
+"x": -67.8,
+"y": 3.29,
+"z": 183.8,
+"height": 29.0,
+"rank": 3
+},
+{
+"name": "Palazzetto Tornabuoni",
+"kind": "other",
+"x": -324.8,
+"y": 2.95,
+"z": -139.4,
+"height": 29.0,
+"rank": 3
+},
+{
+"name": "Autunno",
+"kind": "monument",
+"x": -407.9,
+"y": -3.32,
+"z": 236.1,
+"height": 28.9,
+"rank": 3
+},
+{
+"name": "Museo interattivo Leonardo da Vinci",
+"kind": "museum",
+"x": 299.2,
+"y": 3.94,
+"z": -484.4,
+"height": 28.8,
+"rank": 3
+},
+{
+"name": "Ex monastero di Sant'Apollonia",
+"kind": "other",
+"x": 112.2,
+"y": 3.95,
+"z": -841.1,
+"height": 28.7,
+"rank": 3
+},
+{
+"name": "Belvedere sull'Arno",
+"kind": "other",
+"x": -44.4,
+"y": 3.57,
+"z": 404.7,
+"height": 28.6,
+"rank": 3
+},
+{
+"name": "San Giovanni Battista",
+"kind": "monument",
+"x": -30.6,
+"y": 3.77,
+"z": 426.1,
+"height": 28.6,
+"rank": 3
+},
+{
+"name": "Via dei Bardi",
+"kind": "square",
+"x": -31.1,
+"y": 3.66,
+"z": 429.7,
+"height": 28.6,
+"rank": 3
+},
+{
+"name": "Carlo Goldoni",
+"kind": "monument",
+"x": -602.1,
+"y": 1.28,
+"z": -11.3,
+"height": 28.5,
+"rank": 3
+},
+{
+"name": "Menelao e Patroclo",
+"kind": "monument",
+"x": 36.7,
+"y": 4.56,
+"z": 165.0,
+"height": 28.5,
+"rank": 3
+},
+{
+"name": "Pegaso",
+"kind": "monument",
+"x": -450.5,
+"y": 33.29,
+"z": 779.5,
+"height": 28.5,
+"rank": 3
+},
+{
+"name": "Piazza dei Rucellai",
+"kind": "square",
+"x": -437.4,
+"y": 1.09,
+"z": -39.0,
+"height": 28.5,
+"rank": 3
+},
+{
+"name": "Vascone",
+"kind": "monument",
+"x": -459.4,
+"y": 29.17,
+"z": 766.7,
+"height": 28.5,
+"rank": 3
+},
+{
+"name": "Piazza degli Scarlatti",
+"kind": "square",
+"x": -566.6,
+"y": 1.03,
+"z": 185.8,
+"height": 28.4,
+"rank": 3
+},
+{
+"name": "Giardino Daniela Misul",
+"kind": "garden",
+"x": 854.5,
+"y": 3.59,
+"z": -281.6,
+"height": 28.3,
+"rank": 3
+},
+{
+"name": "Piazza degli Adimari",
+"kind": "square",
+"x": -27.3,
+"y": 4.28,
+"z": -212.0,
+"height": 28.3,
+"rank": 3
+},
+{
+"name": "Piazzetta Salvatore e Wanda Ferragamo",
+"kind": "square",
+"x": -182.8,
+"y": 2.89,
+"z": 369.2,
+"height": 28.3,
+"rank": 3
+},
+{
+"name": "San Salvatore al Vescovo",
+"kind": "church",
+"x": -92.4,
+"y": 3.47,
+"z": -253.1,
+"height": 28.3,
+"rank": 3
+},
+{
+"name": "Piazza San Simone",
+"kind": "square",
+"x": 415.3,
+"y": 2.65,
+"z": 70.8,
+"height": 28.2,
+"rank": 3
+},
+{
+"name": "Ercole uccide il centauro Nesso",
+"kind": "monument",
+"x": 25.1,
+"y": 4.55,
+"z": 159.1,
+"height": 28.1,
+"rank": 3
+},
+{
+"name": "Il Ratto delle Sabine",
+"kind": "monument",
+"x": 29.3,
+"y": 4.71,
+"z": 154.3,
+"height": 28.1,
+"rank": 3
+},
+{
+"name": "Lediesis - La Madonna",
+"kind": "monument",
+"x": 167.9,
+"y": 4.08,
+"z": -28.1,
+"height": 28.1,
+"rank": 3
+},
+{
+"name": "Oratorio dei Buonomini di San Martino",
+"kind": "church",
+"x": 126.9,
+"y": 4.48,
+"z": -25.5,
+"height": 28.1,
+"rank": 3
+},
+{
+"name": "Piazza San Martino",
+"kind": "square",
+"x": 134.8,
+"y": 4.4,
+"z": -21.9,
+"height": 28.1,
+"rank": 3
+},
+{
+"name": "Studio Fotografico Sandro Michaehelles",
+"kind": "museum",
+"x": 294.4,
+"y": 3.36,
+"z": 664.8,
+"height": 27.9,
+"rank": 3
+},
+{
+"name": "Chiesa Evangelica",
+"kind": "church",
+"x": -630.1,
+"y": -0.57,
+"z": -65.7,
+"height": 27.8,
+"rank": 3
+},
+{
+"name": "Tabernacolo del Bargello",
+"kind": "other",
+"x": 286.5,
+"y": 2.73,
+"z": 9.7,
+"height": 27.8,
+"rank": 3
+},
+{
+"name": "Chiesa dell'Ospedale San Giovanni di Dio",
+"kind": "church",
+"x": -674.3,
+"y": -0.71,
+"z": -113.7,
+"height": 27.4,
+"rank": 3
+},
+{
+"name": "Collezioni dell'Osservatorio Ximeniano",
+"kind": "museum",
+"x": -9.8,
+"y": 3.3,
+"z": -457.4,
+"height": 27.4,
+"rank": 3
+},
+{
+"name": "Piazzetta Piero Calamandrei",
+"kind": "square",
+"x": 389.3,
+"y": 4.83,
+"z": -93.6,
+"height": 27.4,
+"rank": 3
+},
+{
+"name": "Canto de' Carnesecchi",
+"kind": "square",
+"x": -264.3,
+"y": 1.88,
+"z": -303.1,
+"height": 27.3,
+"rank": 3
+},
+{
+"name": "Monumento a Giovanni delle Bande Nere",
+"kind": "monument",
+"x": -21.8,
+"y": 2.5,
+"z": -479.4,
+"height": 27.2,
+"rank": 3
+},
+{
+"name": "Tabernacolo del Velo della Veronica",
+"kind": "other",
+"x": 302.3,
+"y": 4.23,
+"z": -598.9,
+"height": 27.2,
+"rank": 3
+},
+{
+"name": "Museo de Medici",
+"kind": "museum",
+"x": 266.5,
+"y": 3.6,
+"z": -448.5,
+"height": 27.1,
+"rank": 3
+},
+{
+"name": "Casa Vasari",
+"kind": "other",
+"x": 460.7,
+"y": 2.13,
+"z": 290.5,
+"height": 27.0,
+"rank": 3
+},
+{
+"name": "Piazza di Santa Maria Maggiore",
+"kind": "square",
+"x": -204.0,
+"y": 2.97,
+"z": -275.3,
+"height": 27.0,
+"rank": 3
+},
+{
+"name": "Oratorio dei Santi Jacopo e Filippo",
+"kind": "church",
+"x": -563.6,
+"y": -0.04,
+"z": -305.8,
+"height": 26.6,
+"rank": 3
+},
+{
+"name": "Galleria Frilli",
+"kind": "museum",
+"x": -530.7,
+"y": 0.9,
+"z": -82.1,
+"height": 26.4,
+"rank": 3
+},
+{
+"name": "Ex anfiteatro romano di Firenze",
+"kind": "other",
+"x": 392.1,
+"y": 2.49,
+"z": 160.0,
+"height": 26.3,
+"rank": 3
+},
+{
+"name": "Loggia del Pesce",
+"kind": "other",
+"x": 787.2,
+"y": 2.98,
+"z": -95.8,
+"height": 26.3,
+"rank": 3
+},
+{
+"name": "Piazza Nazario Sauro",
+"kind": "square",
+"x": -673.6,
+"y": 0.48,
+"z": 163.1,
+"height": 26.3,
+"rank": 3
+},
+{
+"name": "Le Mie Ceramiche",
+"kind": "monument",
+"x": 482.9,
+"y": 2.15,
+"z": 113.9,
+"height": 26.2,
+"rank": 3
+},
+{
+"name": "Piazza dei Donati",
+"kind": "square",
+"x": 135.8,
+"y": 4.49,
+"z": -64.6,
+"height": 26.2,
+"rank": 3
+},
+{
+"name": "Casa de' Biffi",
+"kind": "other",
+"x": 173.1,
+"y": 3.57,
+"z": -357.6,
+"height": 26.1,
+"rank": 3
+},
+{
+"name": "Fontana di Ganimede",
+"kind": "monument",
+"x": -241.3,
+"y": 34.93,
+"z": 652.9,
+"height": 26.1,
+"rank": 3
+},
+{
+"name": "NATHAN CASSUTO",
+"kind": "monument",
+"x": 190.5,
+"y": 3.22,
+"z": -400.0,
+"height": 26.1,
+"rank": 3
+},
+{
+"name": "Palazzetto del Bianco",
+"kind": "other",
+"x": 184.9,
+"y": 3.61,
+"z": -369.3,
+"height": 26.1,
+"rank": 3
+},
+{
+"name": "Piazzetta di San Michele Visdomini",
+"kind": "square",
+"x": 209.6,
+"y": 3.55,
+"z": -378.4,
+"height": 26.1,
+"rank": 3
+},
+{
+"name": "Lediesis - Sofia Loren",
+"kind": "monument",
+"x": -649.1,
+"y": 1.71,
+"z": 543.8,
+"height": 26.0,
+"rank": 3
+},
+{
+"name": "Tabernacolo delle Fonticine",
+"kind": "monument",
+"x": -272.6,
+"y": 1.18,
+"z": -715.3,
+"height": 26.0,
+"rank": 3
+},
+{
+"name": "Clet Abraham Studio",
+"kind": "monument",
+"x": 478.4,
+"y": 2.48,
+"z": 671.9,
+"height": 25.9,
+"rank": 3
+},
+{
+"name": "Colonna di San Felice",
+"kind": "monument",
+"x": -549.3,
+"y": 3.83,
+"z": 629.2,
+"height": 25.9,
+"rank": 3
+},
+{
+"name": "Otto Atelier",
+"kind": "museum",
+"x": 435.5,
+"y": 2.56,
+"z": 661.6,
+"height": 25.9,
+"rank": 3
+},
+{
+"name": "Piazza de' Rossi",
+"kind": "square",
+"x": -183.9,
+"y": 4.21,
+"z": 421.3,
+"height": 25.9,
+"rank": 3
+},
+{
+"name": "Museo Gioielli - Scuola - Alessandro Dari",
+"kind": "museum",
+"x": 327.5,
+"y": 2.55,
+"z": 678.9,
+"height": 25.8,
+"rank": 3
+},
+{
+"name": "Porta San Giorgio",
+"kind": "other",
+"x": 9.6,
+"y": 61.21,
+"z": 862.1,
+"height": 25.6,
+"rank": 3
+},
+{
+"name": "Studio Fiorentino",
+"kind": "other",
+"x": 126.3,
+"y": 5.02,
+"z": -139.8,
+"height": 25.6,
+"rank": 3
+},
+{
+"name": "Tabernacolo di San Sisto papa",
+"kind": "other",
+"x": -363.7,
+"y": 2.04,
+"z": -121.3,
+"height": 25.4,
+"rank": 3
+},
+{
+"name": "Forte di Belvedere",
+"kind": "other",
+"x": -90.2,
+"y": 73.02,
+"z": 848.7,
+"height": 25.3,
+"rank": 3
+},
+{
+"name": "Cosimo Ridolfi",
+"kind": "monument",
+"x": -642.6,
+"y": 1.74,
+"z": 497.4,
+"height": 25.2,
+"rank": 3
+},
+{
+"name": "Palazzina della Meridiana",
+"kind": "other",
+"x": -493.8,
+"y": 26.87,
+"z": 706.1,
+"height": 25.1,
+"rank": 3
+},
+{
+"name": "Museo Le Macchine di Leonardo da Vinci",
+"kind": "museum",
+"x": 260.4,
+"y": 3.47,
+"z": -436.2,
+"height": 25.0,
+"rank": 3
+},
+{
+"name": "Oratorio di San Francesco Poverino",
+"kind": "church",
+"x": 365.2,
+"y": 5.93,
+"z": -660.6,
+"height": 25.0,
+"rank": 3
+},
+{
+"name": "Ex-monastero di San Silvestro",
+"kind": "other",
+"x": 802.8,
+"y": 4.21,
+"z": -556.9,
+"height": 24.9,
+"rank": 3
+},
+{
+"name": "Piazza dei Pazzi",
+"kind": "square",
+"x": 336.3,
+"y": 4.32,
+"z": -121.4,
+"height": 24.9,
+"rank": 3
+},
+{
+"name": "Cortile dei Fiorentini",
+"kind": "museum",
+"x": 639.0,
+"y": 4.73,
+"z": -594.0,
+"height": 24.8,
+"rank": 3
+},
+{
+"name": "Tabernacolo delle cinque lampade",
+"kind": "other",
+"x": 115.6,
+"y": 3.06,
+"z": -423.5,
+"height": 24.7,
+"rank": 3
+},
+{
+"name": "Bazzanti",
+"kind": "museum",
+"x": -534.5,
+"y": 0.59,
+"z": 27.0,
+"height": 24.6,
+"rank": 3
+},
+{
+"name": "Bottega dell'Opera del Duomo",
+"kind": "other",
+"x": 121.5,
+"y": 4.66,
+"z": -175.9,
+"height": 24.6,
+"rank": 3
+},
+{
+"name": "Chiesa di San Benedetto",
+"kind": "church",
+"x": 148.2,
+"y": 4.62,
+"z": -179.5,
+"height": 24.6,
+"rank": 3
+},
+{
+"name": "DAVID GENAZZANI",
+"kind": "monument",
+"x": 478.1,
+"y": 2.1,
+"z": 22.4,
+"height": 24.6,
+"rank": 3
+},
+{
+"name": "Piazzetta Cardinale Giovanni Benelli",
+"kind": "square",
+"x": 123.7,
+"y": 4.57,
+"z": -167.6,
+"height": 24.6,
+"rank": 3
+},
+{
+"name": "Tabernacolo delle Stinche",
+"kind": "other",
+"x": 441.8,
+"y": 2.24,
+"z": 21.4,
+"height": 24.6,
+"rank": 3
+},
+{
+"name": "Croce al Trebbio",
+"kind": "monument",
+"x": -386.5,
+"y": 1.53,
+"z": -258.1,
+"height": 24.5,
+"rank": 3
+},
+{
+"name": "Museo del Giocattolo e di Pinocchio",
+"kind": "museum",
+"x": 254.1,
+"y": 3.89,
+"z": -207.7,
+"height": 24.5,
+"rank": 3
+},
+{
+"name": "Tabernacolo del Canto alla Badessa",
+"kind": "other",
+"x": 547.9,
+"y": 2.04,
+"z": -21.0,
+"height": 24.5,
+"rank": 3
+},
+{
+"name": "Tabernacolo del Canto alla Cuculia",
+"kind": "other",
+"x": -745.6,
+"y": 0.39,
+"z": 342.1,
+"height": 24.5,
+"rank": 3
+},
+{
+"name": "Piazza San Paolino",
+"kind": "square",
+"x": -582.9,
+"y": 0.48,
+"z": -230.9,
+"height": 24.4,
+"rank": 3
+},
+{
+"name": "Tabernacolo di Sant'Ambrogio",
+"kind": "other",
+"x": 910.2,
+"y": 2.41,
+"z": -104.0,
+"height": 24.3,
+"rank": 3
+},
+{
+"name": "Campucc10",
+"kind": "museum",
+"x": -703.3,
+"y": 2.52,
+"z": 742.1,
+"height": 24.1,
+"rank": 3
+},
+{
+"name": "Pia casa di lavoro di Montedomini",
+"kind": "other",
+"x": 990.0,
+"y": 3.27,
+"z": 305.2,
+"height": 24.0,
+"rank": 3
+},
+{
+"name": "San Ferdinando",
+"kind": "church",
+"x": 979.6,
+"y": 3.31,
+"z": 329.5,
+"height": 24.0,
+"rank": 3
+},
+{
+"name": "Ex convento di San Francesco de' Macci",
+"kind": "other",
+"x": 778.7,
+"y": 2.61,
+"z": 192.8,
+"height": 23.9,
+"rank": 3
+},
+{
+"name": "I Mosaici di Lastrucci",
+"kind": "other",
+"x": 789.5,
+"y": 2.11,
+"z": 196.7,
+"height": 23.9,
+"rank": 3
+},
+{
+"name": "Piazza di Santa Maria in Campo",
+"kind": "square",
+"x": 223.4,
+"y": 3.95,
+"z": -174.9,
+"height": 23.9,
+"rank": 3
+},
+{
+"name": "Casa S. Felize",
+"kind": "museum",
+"x": -609.7,
+"y": 3.38,
+"z": 670.0,
+"height": 23.7,
+"rank": 3
+},
+{
+"name": "Museo di Casa Martelli",
+"kind": "museum",
+"x": -150.2,
+"y": 2.19,
+"z": -372.9,
+"height": 23.7,
+"rank": 3
+},
+{
+"name": "Piazza di San Pancrazio",
+"kind": "square",
+"x": -437.9,
+"y": 1.72,
+"z": -127.6,
+"height": 23.6,
+"rank": 3
+},
+{
+"name": "Taras Ševčenko",
+"kind": "monument",
+"x": 415.1,
+"y": 4.72,
+"z": -190.0,
+"height": 23.5,
+"rank": 3
+},
+{
+"name": "Compagnia di Sant'Antonio Abate",
+"kind": "church",
+"x": 415.0,
+"y": 4.17,
+"z": -524.0,
+"height": 23.4,
+"rank": 3
+},
+{
+"name": "Largo San Francesco d'Assisi",
+"kind": "square",
+"x": 541.8,
+"y": 1.93,
+"z": 249.1,
+"height": 23.4,
+"rank": 3
+},
+{
+"name": "Lopez",
+"kind": "museum",
+"x": -587.0,
+"y": 3.55,
+"z": 669.2,
+"height": 23.4,
+"rank": 3
+},
+{
+"name": "Piazza Carlo Levi",
+"kind": "square",
+"x": -327.2,
+"y": 5.55,
+"z": 496.9,
+"height": 23.4,
+"rank": 3
+},
+{
+"name": "Piazza Anna Maria Ichino",
+"kind": "square",
+"x": -522.7,
+"y": 4.94,
+"z": 634.0,
+"height": 23.3,
+"rank": 3
+},
+{
+"name": "Piazza dei Maccheroni",
+"kind": "square",
+"x": 134.6,
+"y": 4.36,
+"z": -200.3,
+"height": 23.3,
+"rank": 3
+},
+{
+"name": "Piazza di San Remigio",
+"kind": "square",
+"x": 256.3,
+"y": 1.73,
+"z": 240.3,
+"height": 23.3,
+"rank": 3
+},
+{
+"name": "Museo dell'Opificio delle Pietre Dure",
+"kind": "museum",
+"x": 289.0,
+"y": 4.55,
+"z": -614.7,
+"height": 23.1,
+"rank": 3
+},
+{
+"name": "Ex oratorio di Gesù Pellegrino",
+"kind": "other",
+"x": 165.4,
+"y": 4.31,
+"z": -870.7,
+"height": 23.0,
+"rank": 3
+},
+{
+"name": "Oratorio di Santa Maria delle Grazie",
+"kind": "church",
+"x": 269.4,
+"y": 3.55,
+"z": 387.6,
+"height": 23.0,
+"rank": 3
+},
+{
+"name": "Spedale degli Innocenti",
+"kind": "other",
+"x": 483.5,
+"y": 3.96,
+"z": -607.2,
+"height": 23.0,
+"rank": 3
+},
+{
+"name": "Mari del sud",
+"kind": "museum",
+"x": -790.8,
+"y": 1.85,
+"z": 641.7,
+"height": 22.9,
+"rank": 3
+},
+{
+"name": "Piazza del Mercato Centrale",
+"kind": "square",
+"x": -101.8,
+"y": 2.06,
+"z": -649.1,
+"height": 22.8,
+"rank": 3
+},
+{
+"name": "Tabernacolo di via dei Malcontenti",
+"kind": "other",
+"x": 842.4,
+"y": 2.29,
+"z": 300.3,
+"height": 22.7,
+"rank": 3
+},
+{
+"name": "Tindaro Screpolato",
+"kind": "monument",
+"x": -350.4,
+"y": 53.14,
+"z": 855.4,
+"height": 22.6,
+"rank": 3
+},
+{
+"name": "Ex chiesa di Santa Maria di Orbatello",
+"kind": "other",
+"x": 608.3,
+"y": 3.87,
+"z": -445.3,
+"height": 22.5,
+"rank": 3
+},
+{
+"name": "Casa Abitata",
+"kind": "museum",
+"x": -353.7,
+"y": 1.58,
+"z": -248.1,
+"height": 22.4,
+"rank": 3
+},
+{
+"name": "Galleria dell'Accademia - Collezione degli Strumenti Musicali del Conservatorio Luigi Cherubini",
+"kind": "museum",
+"x": 254.6,
+"y": 4.74,
+"z": -656.1,
+"height": 22.2,
+"rank": 3
+},
+{
+"name": "Greta Thunberg",
+"kind": "monument",
+"x": 243.7,
+"y": 4.52,
+"z": -653.1,
+"height": 22.2,
+"rank": 3
+},
+{
+"name": "Piazza Filippo Brunelleschi",
+"kind": "square",
+"x": 364.7,
+"y": 4.22,
+"z": -479.0,
+"height": 22.2,
+"rank": 3
+},
+{
+"name": "Sant'Onofrio",
+"kind": "church",
+"x": -336.9,
+"y": 1.32,
+"z": -785.0,
+"height": 22.2,
+"rank": 3
+},
+{
+"name": "Villa Sepp",
+"kind": "other",
+"x": 892.8,
+"y": 3.89,
+"z": -434.9,
+"height": 22.2,
+"rank": 3
+},
+{
+"name": "ExitEnter - Salire la scala",
+"kind": "monument",
+"x": -709.7,
+"y": -1.02,
+"z": -309.4,
+"height": 22.0,
+"rank": 3
+},
+{
+"name": "Monumento ai caduti della battaglia de Mentana",
+"kind": "monument",
+"x": 219.9,
+"y": 3.33,
+"z": 373.4,
+"height": 22.0,
+"rank": 3
+},
+{
+"name": "Piazza delle Belle Arti",
+"kind": "square",
+"x": 241.8,
+"y": 4.39,
+"z": -642.2,
+"height": 21.4,
+"rank": 3
+},
+{
+"name": "Piazza di Santa Maria Nuova",
+"kind": "square",
+"x": 360.9,
+"y": 4.47,
+"z": -286.2,
+"height": 21.4,
+"rank": 3
+},
+{
+"name": "Casa di Galileo Galilei",
+"kind": "other",
+"x": 58.3,
+"y": 43.31,
+"z": 662.5,
+"height": 21.3,
+"rank": 3
+},
+{
+"name": "Benvenuto Cellini",
+"kind": "monument",
+"x": -156.7,
+"y": -3.41,
+"z": 295.7,
+"height": 21.0,
+"rank": 3
+},
+{
+"name": "Grotta di Adamo ed Eva",
+"kind": "monument",
+"x": -681.5,
+"y": 6.13,
+"z": 803.5,
+"height": 21.0,
+"rank": 3
+},
+{
+"name": "Casino Salviati",
+"kind": "other",
+"x": 926.0,
+"y": 4.78,
+"z": -753.4,
+"height": 20.9,
+"rank": 3
+},
+{
+"name": "Casa famiglia Santa Lucia",
+"kind": "church",
+"x": 929.0,
+"y": 4.91,
+"z": -776.0,
+"height": 20.6,
+"rank": 3
+},
+{
+"name": "Ex ospizio di Orbatello",
+"kind": "other",
+"x": 617.7,
+"y": 4.1,
+"z": -467.8,
+"height": 20.5,
+"rank": 3
+},
+{
+"name": "Nokike",
+"kind": "museum",
+"x": -847.2,
+"y": 1.5,
+"z": 590.7,
+"height": 20.5,
+"rank": 3
+},
+{
+"name": "Giardino del Museo Archeologico Nazionale di Firenze",
+"kind": "garden",
+"x": 552.7,
+"y": 5.48,
+"z": -633.9,
+"height": 20.2,
+"rank": 3
+},
+{
+"name": "Parco della Specola",
+"kind": "garden",
+"x": -564.0,
+"y": 17.22,
+"z": 762.8,
+"height": 19.9,
+"rank": 3
+},
+{
+"name": "Giardino Giapponese",
+"kind": "garden",
+"x": 637.4,
+"y": 19.97,
+"z": 777.4,
+"height": 19.8,
+"rank": 3
+},
+{
+"name": "Tabernacolo di Montiloro",
+"kind": "other",
+"x": 672.3,
+"y": 3.29,
+"z": -374.0,
+"height": 19.8,
+"rank": 3
+},
+{
+"name": "Giardino Regina Elena di Romania",
+"kind": "garden",
+"x": 824.0,
+"y": 44.02,
+"z": 782.3,
+"height": 19.7,
+"rank": 3
+},
+{
+"name": "Ex convento di San Girolamo",
+"kind": "other",
+"x": 915.3,
+"y": 3.02,
+"z": 427.5,
+"height": 18.9,
+"rank": 3
+},
+{
+"name": "Collezione Casamonti",
+"kind": "museum",
+"x": 615.2,
+"y": 4.58,
+"z": 615.3,
+"height": 18.4,
+"rank": 3
+},
+{
+"name": "Monumento ai Caduti delle Guerre d'Indipendenza",
+"kind": "monument",
+"x": -391.7,
+"y": 2.1,
+"z": -457.2,
+"height": 18.4,
+"rank": 3
+},
+{
+"name": "Parco di Palazzo Vegni",
+"kind": "garden",
+"x": 369.1,
+"y": 21.62,
+"z": 771.6,
+"height": 18.2,
+"rank": 3
+},
+{
+"name": "Sala del Perugino Nella Chiesa di Santa Maria Maddalena Dei Pazzi",
+"kind": "museum",
+"x": 748.9,
+"y": 4.47,
+"z": -406.8,
+"height": 18.0,
+"rank": 3
+},
+{
+"name": "Giardino di Palazzo Capponi",
+"kind": "garden",
+"x": 678.5,
+"y": 5.6,
+"z": -824.7,
+"height": 17.8,
+"rank": 3
+},
+{
+"name": "Giardino Enzo Bonaventura",
+"kind": "garden",
+"x": 516.2,
+"y": 5.37,
+"z": -803.0,
+"height": 17.1,
+"rank": 3
+},
+{
+"name": "Giardino Martin Lutero",
+"kind": "garden",
+"x": 207.6,
+"y": 5.0,
+"z": 557.6,
+"height": 16.8,
+"rank": 3
+},
+{
+"name": "Giardino del Conte",
+"kind": "garden",
+"x": -460.4,
+"y": 45.55,
+"z": 843.8,
+"height": 15.7,
+"rank": 3
+},
+{
+"name": "Porta San Miniato",
+"kind": "other",
+"x": 543.4,
+"y": 3.99,
+"z": 755.0,
+"height": 15.4,
+"rank": 3
+},
+{
+"name": "Cappella",
+"kind": "church",
+"x": -686.1,
+"y": 2.69,
+"z": -697.8,
+"height": 14.1,
+"rank": 3
+},
+{
+"name": "Belvedere Franco Zeffirelli",
+"kind": "other",
+"x": 731.7,
+"y": 52.33,
+"z": 797.0,
+"height": 14.0,
+"rank": 3
+},
+{
+"name": "L'Uomo Comune",
+"kind": "monument",
+"x": 289.5,
+"y": -3.14,
+"z": 505.8,
+"height": 12.8,
+"rank": 3
+},
+{
+"name": "Copia del David",
+"kind": "monument",
+"x": 818.9,
+"y": 59.78,
+"z": 850.8,
+"height": 8.3,
+"rank": 3
+},
+{
+"name": "Anfiteatro di Boboli",
+"kind": "other",
+"x": -318.7,
+"y": 27.88,
+"z": 737.8,
+"height": 7.9,
+"rank": 3
+},
+{
+"name": "Vasca in granito grigio",
+"kind": "monument",
+"x": -317.5,
+"y": 27.9,
+"z": 738.5,
+"height": 7.9,
+"rank": 3
+},
+{
+"name": "Il Giardino Dell'Iris",
+"kind": "garden",
+"x": 963.6,
+"y": 38.72,
+"z": 830.4,
+"height": 7.6,
+"rank": 3
+}
+]
